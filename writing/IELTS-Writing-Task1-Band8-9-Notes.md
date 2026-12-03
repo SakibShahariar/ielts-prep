@@ -11,11 +11,11 @@
 - **Part 4** — Class 4 notes: processes & maps, linkers and change vocabulary
 - **Part 5** — Standalone synonym bank by headword
 - **Part 6** — Lecture-backed Task 1 operating system (Lectures 1–3)
-- **Companion** — `task1-model-answers-practice.md`: full Band 8–9 answers for the three original practice graphs
+- **Companion** — `reference/task1-model-answers-practice.md`: full Band 8–9 answers for the three original practice graphs
 - **Companion** — `ielts-writing-linkers-and-synonyms.md`: linkers by location + adjective/adverb synonyms
-- **Companion** — `ielts-writing-lecture1-handout.md`: Mentors Lecture 1 handout, extracted and upgraded
-- **Companion** — `ielts-writing-lecture2-handout.md`: Mentors Lecture 2 handout, line graphs/tables/data language
-- **Companion** — `ielts-writing-lecture3-handout.md`: Mentors Lecture 3 handout, processes/maps/body language
+- **Companion** — `reference/ielts-writing-lecture1-handout.md`: Mentors Lecture 1 handout, extracted and upgraded
+- **Companion** — `reference/ielts-writing-lecture2-handout.md`: Mentors Lecture 2 handout, line graphs/tables/data language
+- **Companion** — `reference/ielts-writing-lecture3-handout.md`: Mentors Lecture 3 handout, processes/maps/body language
 
 ---
 
@@ -918,7 +918,7 @@ stages — mix time linkers (`next`, `then`, `subsequently`) with stage verbs (`
 
 **Note:** the original task images have been supplied, so all figures and features above are
 confirmed. Full Band 8–9 model answers for all three class-4 tasks are in
-`task1-model-answers-practice.md`.
+`reference/task1-model-answers-practice.md`.
 
 ---
 
