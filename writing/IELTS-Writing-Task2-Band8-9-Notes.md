@@ -52,12 +52,15 @@ Use these as **collocations**, not interchangeable labels: `a significant drawba
 ## 4. Analysing the prompt — class example
 
 > *Some people opine that auto rickshaws should be banned at present.*
-> (i) Do you agree or disagree? · (ii) Is this a positive or negative improvement?
-> (iii) Do the advantages of this trend outweigh its disadvantages?
-
-**Do this before writing:** circle every question. One prompt can contain **several** tasks —
-missing a part weakens Task Response, sometimes substantially. Do not assume a fixed
-band cap; develop every required part and make the position clear.
+>
+> The lesson notes list three possible versions of the instruction:
+> - (i) Do you agree or disagree?
+> - (ii) Is this a positive or negative development?
+> - (iii) Do the advantages of this trend outweigh its disadvantages?
+>
+> **Treat these as alternative question versions, not three instructions in one prompt.**
+> In the exam, answer the exact instruction printed in your question. If a real prompt
+> contains two questions, answer both; do not import tasks from another version.
 
 ## 5. A reliable 4-paragraph structure + flexible body development
 
