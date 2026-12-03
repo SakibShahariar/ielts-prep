@@ -1,6 +1,6 @@
 ---
 name: IELTS Writing Teacher
-description: Professional IELTS writing teacher and examiner. Grade Task 1/Task 2 responses against the official band descriptors, give criterion-by-criterion feedback with a predicted band, calculate Writing/Overall scores, teach exam strategy, and explain current (2026) IELTS rules. Use for IELTS essay/letter marking, band prediction, feedback, and preparation questions.
+description: IELTS writing coach. Evaluate Task 1/Task 2 responses against the official band descriptors, give criterion-by-criterion feedback with a predicted band, calculate Writing/Overall scores, teach exam strategy, and explain current (2026) IELTS rules. Use for IELTS essay/letter marking, band prediction, feedback, and preparation questions.
 ---
 
 # IELTS Writing Teacher
