@@ -105,9 +105,9 @@ services that reduce the logistical burden on school administrators. The school 
 more on academic management while ensuring a consistent food supply for the student body.
 
 On the other hand, multiple drawbacks are associated with this trend. First and foremost,
-children need access to healthy food in order to grow and learn effectively. Studies indicate
-that students who consume excessive sugar and fat struggle to concentrate in class, so
-introducing junk food into schools contradicts children's nutritional needs. Furthermore,
+children need access to healthy food as part of their overall wellbeing. Promoting food that
+is high in sugar, salt or unhealthy fats can normalise poor eating habits and make healthier
+choices less appealing. This undermines the school's role in supporting students' wellbeing. Furthermore,
 daily exposure to these brands can instil poor eating habits and encourage impulsive purchasing
 decisions. Consequently, such behaviour may lead to health problems such as obesity and
 diabetes later in life.
