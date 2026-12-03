@@ -1,13 +1,13 @@
 # IELTS Writing Task 1 — Templates by Visual Type (Band 8–9)
 
-> Each type now includes: **the example visual (as data)** → **a full 165–185-word model using the
-> fixed frame** → **what to do when the visual has multiple series**. Bracketed items in the
-> skeleton are the parts you replace; the models show them filled in.
-> Learn the patterns — never memorise a model.
+> Each type includes example data, a model response and guidance for handling multiple series.
+> The suggested frames are flexible starting points, not compulsory wording or paragraph counts.
+> Task 1 requires at least 150 words; there is no official upper target. Learn the patterns — never
+> memorise a model.
 
 ---
 
-## Fixed frame (use this for every type)
+## Flexible frame (adapt it to the visual)
 
 ```
 P1  The provided [type] illustrates information regarding [topic] [period/place].
@@ -20,14 +20,15 @@ P3  Looking at the details, it can be observed that [group A]. [Data + compariso
 P4  Upon closer inspection, it is apparent that [group B]. [Data + ending.]
 ```
 
-**Fixed linker set:** `while` (intro) · `whereas` / `while` (overview/body contrast) ·
-`On the other hand` (second visual) · `As a result / Consequently / Therefore` (results).
-Referencing (`this trend`, `the former`, `such a rise`) does more work than extra linkers.
+**Useful linking options:** `while` / `whereas` for contrast, and `by contrast`, `meanwhile` or
+`in comparison` where they express the relationship accurately. Use result linkers such as
+`therefore` only when the second point is genuinely a consequence. Referencing (`this trend`,
+`the former`, `such a rise`) often avoids unnecessary linkers.
 
-> "3 paragraphs or 4?" — Task 1 has **3 logical parts** (Intro, Overview, Body). The Body is
-> normally split into two paragraphs → **4 physical paragraphs**, which your teacher prescribed in
-> class 1. Combining Intro + Overview into one paragraph is a valid 3-paragraph variant; the
-> overview must still be clearly marked with `Overall`.
+ > A clear response normally includes an introduction, an overview and detail paragraphs.
+> Four paragraphs (introduction, overview and two detail paragraphs) are a useful default, not a
+> rule. Three paragraphs can also work if the details are grouped clearly; the overview must remain
+> easy to identify.
 
 ---
 
@@ -88,7 +89,7 @@ the smallest monthly increase occurring between November and December.
 | Group | Line | Pattern to name |
 |---|---|---|
 | Leader | Malaysia | highest from 1980, steady climb, levels off |
-| Overtaker | Indonesia | lowest start, fastest growth, crosses Philippines after 2020 |
+| Overtaker | Indonesia | lowest start, fastest growth, draws level with the Philippines in 2010 and is ahead by 2020 |
 | Fluctuator | Philippines | peak in 1990, dip to 2010, recovery |
 | Laggard | Thailand | slowest growth, stays lowest |
 
@@ -104,9 +105,9 @@ The provided line graph illustrates information regarding the proportion of the 
 in cities in four Asian countries between 1970 and 2020, with projections to 2040. Figures are
 given as percentages.
 
-Overall, it is evident that Malaysia remained the most urbanised country for most of the period,
-while Indonesia is forecast to overtake the Philippines after 2020. All four countries are expected
-to finish higher than they began.
+Overall, Malaysia was slightly behind the Philippines in 1970 but became the most urbanised
+country from 1980 onwards. Indonesia had drawn level with the Philippines by 2010 and was already
+ahead in 2020; all four countries are projected to finish higher than they began.
 
 Looking at the details, it can be observed that Malaysia rose steadily from about 30% in 1970 to
 roughly 75% in 2020, with no significant reversals. The Philippines followed a less consistent
