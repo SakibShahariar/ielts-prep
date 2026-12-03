@@ -56,7 +56,7 @@ Choose the most significant features. Do not list exact figures here. The overvi
 - Put exact data in the body, not the overview.
 - Select and compare key features; do not describe every number.
 - Report what the visual shows. Do not give opinions or explanations from outside the visual.
-- Aim for **165–185 words** as a practical target; the official minimum is 150.
+- Write at least **150 words**. There is no required target range above the minimum; prioritise selecting and clearly reporting the key features.
 - Four paragraphs are a reliable default, but clarity and logical grouping matter more than forcing an awkward split.
 
 ---
