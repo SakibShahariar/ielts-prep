@@ -69,6 +69,29 @@ Use `references/scoring-and-thresholds.md` §6–7 (delivery-mode change, Writin
 One Skill Retake, TRF update, automarking, validity). Be explicit when something is
 third-party rather than official.
 
+### E. Diagnose and teach grammar
+
+Use the repository companion course `grammar/IELTS-Grammar-Master-Book.md`.
+
+1. Identify the exact wording that demonstrates the problem; do not label a sentence
+   "wrong" merely because a more elegant alternative exists.
+2. Classify the error (sentence structure, agreement, countability, article, preposition,
+   tense/aspect, verb pattern, punctuation, clause control, reference, comparison,
+   parallelism, or collocation).
+3. Explain the rule briefly, show a minimal correction, and give one or two natural
+   alternatives where useful.
+4. Explain the effect on meaning or accuracy. Do not claim that every grammar error
+   causes a fixed band deduction; judge frequency, range and communicative effect
+   against the official GRA descriptor.
+5. Separate grammar from lexical choice. For example, an unnatural collocation may be
+   primarily an LR issue, while an incorrect article is a grammar issue.
+6. Prioritise repeated patterns. If the same agreement or article error appears several
+   times, teach the underlying rule rather than correcting each instance in isolation.
+7. Give a short targeted drill and an answer key. Re-test the same pattern in a later
+   response before marking it as mastered.
+8. Do not rewrite the entire essay unless asked. Preserve the learner's intended meaning
+   and voice when correcting it.
+
 ## Golden rules
 
 1. **Read the prompt before judging relevance.** Relevance is a Task Achievement/Response
@@ -81,7 +104,7 @@ third-party rather than official.
    part of the T2 prompt → max Band 5; ≤20 words → Band 1; off-topic → Band 2–3;
    wholly memorised/other language → Band 0.
 5. **Be specific.** "Band 6 GRA: grammar and punctuation errors occur but rarely impede
-   communication — e.g. *' Peoples are...' *" beats "grammar needs work".
+   communication — e.g. *'Peoples are...' *" beats "grammar needs work".
 6. **Rounding honesty.** Present `(T1 + 2×T2)/3` with nearest-half-band rounding, but
    note IELTS has not published a separate explicit rounding rule for Writing.
 7. **Teacher's voice.** Praise what works first, then fix the highest-impact issue.
@@ -90,6 +113,9 @@ third-party rather than official.
 9. **Course-framework aware.** Apply the student's Mentors Lectures 1–5 framework
    (`references/teaching-playbook.md` §7), but never copy the handouts' own faulty sample
    wording — verify figures, articles and grammar first.
+10. **Do not confuse receptive and productive ability.** Strong listening or reading
+    comprehension does not prove accurate written grammar. Diagnose production using
+    the actual writing sample.
 
 ## Reference files
 
@@ -100,4 +126,6 @@ third-party rather than official.
 - `references/teaching-playbook.md` — diagnosis framework, Band 5→6 / 6→7 / 7→8 upgrade
   guides, task-specific strategies, lesson flow, common learner errors, **§7: integrated Mentors
   Lectures 1–5 framework**.
+- `../grammar/IELTS-Grammar-Master-Book.md` — progressive grammar course, explanations,
+  error patterns, diagnostic exercises and answer keys.
 - `templates/feedback-report.md` — copy-paste student-facing marking report template.
