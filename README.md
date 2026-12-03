@@ -7,6 +7,7 @@ Target band: **8–9** (not merely 8+).
 
 ```
 ielts-prep/
+├── grammar/     Progressive grammar course, diagnostic practice and answer keys
 ├── writing/     Task 1 (classes 1–4), Task 2 (classes 1–3), templates, linkers, model answers
 ├── reading/     Reading master book (all question types)
 ├── listening/   Listening master book (all question types)
@@ -15,6 +16,9 @@ ielts-prep/
 ```
 
 ## What is where
+
+### grammar/
+- `IELTS-Grammar-Master-Book.md` — progressive grammar course covering sentence structure, agreement, countability, articles, prepositions, tense, clauses, punctuation, IELTS task grammar, editing and practice exercises. This is a living resource and will be expanded with new lessons and review sets.
 
 ### writing/
 - `IELTS-Writing-Task1-Band8-9-Notes.md` — master file: all Task 1 classes, synonym bank
@@ -34,7 +38,7 @@ ielts-prep/
 One master Band 8–9 book per section, each built from official IELTS sources.
 
 ### skills/
-- `ielts-writing-teacher` — grades essay responses against the descriptors
+- `ielts-writing-teacher` — grades essay responses against the descriptors and uses the grammar course to diagnose recurring accuracy problems
 - `ielts-reading-coach` — reviews answers with passage evidence
 - `ielts-listening-coach` — reviews answers with transcript evidence
 - `ielts-speaking-coach` — grades spoken answers against the official Band 8/9 descriptors
@@ -46,7 +50,7 @@ The four study folders are available at their original short paths via symlinks:
 ```
 ~/ielts-writing  ->  ielts-prep/writing
 ~/ielts-reading  ->  ielts-prep/reading
-~/ielts-listening -> ielts-prep/listening
+~/ielts-listening ->  ielts-prep/listening
 ~/ielts-speaking ->  ielts-prep/speaking
 ```
 
@@ -63,6 +67,7 @@ git add -A && git commit -m "Update <skill-name> skill" && git push
 
 ## Status
 
+- Grammar: first 16-unit master course and diagnostic practice set added; ongoing expansion planned
 - Task 1 classes 1–4: captured and upgraded to Band 8–9
 - Task 2 classes 1–3: captured and consolidated; further classes may be added
 - Reading, Listening, Speaking: complete master books
