@@ -42,17 +42,19 @@ Each correct answer = 1 mark, out of 40. IELTS publishes **average** marks neede
 each band; precise cut-offs vary slightly between test versions.
 
 | Band | Academic Reading (avg. correct) | GT Reading (avg. correct) |
-|---|---|---|
-| 5 | 15 | 4 |
-| 6 | 23 | 5 |
-| 7 | 30 | 6 |
-| 8 | 35 | 7 |
+|---|---:|---:|
+| 4 | — | 15 |
+| 5 | 15 | 23 |
+| 6 | 23 | 30 |
+| 7 | 30 | 35 |
+| 8 | 35 | — |
 
 Notes:
 - Academic and GT Reading use the same scale, but GT usually requires **more** correct
   answers for a given band because its texts are easier.
-- Band 9 is typically ~39–40 correct, but IELTS does not publish a fixed published
-  average for it here — treat it as approximate.
+- IELTS's current summary table publishes average marks through Band 8 for Academic
+  and Band 7 for GT. Band 9 estimates are approximate; do not present them as official
+  fixed cut-offs.
 - Bands are reported in whole and half bands (e.g. 6.5).
 
 ## 4. Answer-form rules
