@@ -527,7 +527,7 @@ Write R (reformers), P (Paxton) or C (city authorities).
 13. **i** — C describes the shift to scientific study.
 14. **iii** — D is about modern competing demands. (Heading v is the distractor: industrialisation is mentioned but the paragraph is not about its decline.)
 15. **Liverpool** — B.
-16. **museums** (or botanical collections / labelled trees) — C.
+16. **museums** — C. The sentence asks for the item after “labelled trees and”; “botanical collections” and “labelled trees” are other items in the same list, not valid answers for this gap.
 17. **kilometre** — D: "more than a kilometre from a park."
 18. **R** — A.
 19. **P** — B.
