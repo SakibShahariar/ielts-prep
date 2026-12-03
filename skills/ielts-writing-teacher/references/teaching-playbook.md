@@ -7,7 +7,7 @@ For any student response, classify in this order:
 1. **Task failure first.** Is the prompt fully addressed? Is there an overview (T1
    Academic)? Are all three bullet points covered (T1 GT)? Is the position clear and
    developed (T2)? If not, fix this before polishing language — it is the biggest
-   band lever and carries caps.
+   band lever. It can strongly limit Task Achievement/Response, but do not apply a mechanical band cap unless the public descriptor explicitly states one.
 2. **Organisation second.** Is there clear progression? Does each paragraph have one
    central topic? Are ideas sequenced logically *inside* paragraphs?
 3. **Language third.** Range and accuracy of vocabulary and grammar, error frequency
@@ -69,7 +69,7 @@ Never teach grammar to a student whose essay answers the wrong question.
 - Format: full connected prose, ~150+ words, no bullets/headings/greeting/sign-off,
   formal or neutral style. Paragraphs matter mainly at Bands 8–9.
 - Common failure: describing details accurately but never saying what the whole chart
-  shows → Band 5–6 ceiling.
+  shows → a serious Task Achievement weakness; judge the band from the full descriptor, not a fixed ceiling.
 
 ### General Training Task 1
 - Identify the situation, recipient and required **tone** (informal friend / semi-formal
@@ -77,7 +77,8 @@ Never teach grammar to a student whose essay answers the wrong question.
 - Answer all **three bullet points** and extend each appropriately. If a bullet asks
   for "suggestions" or "problems", give more than one.
 - State the purpose early. Use greeting and sign-off matched to the register.
-- Common failure: right content, wrong register (too chatty to a manager) → Band 5–6.
+- Common failure: right content, wrong register (too chatty to a manager) → a significant
+  Task Achievement weakness; assess it against the full descriptor.
 
 ### Task 2 (both modules)
 - Decode the prompt: topic + task words + all parts + question type. Answer exactly
@@ -87,7 +88,7 @@ Never teach grammar to a student whose essay answers the wrong question.
   keep examples relevant (own experience allowed).
 - Balance: if a "discuss both views + your opinion" prompt, cover both views *and*
   give your opinion.
-- Timed structure: ~5 min plan, ~30–32 min writing, ~3–5 min checking. Aim 260–290 words.
+- Timed structure: use a brief plan, leave most of the 40 minutes for writing, and reserve a few minutes to check. The official minimum is 250 words; there is no required target range above it. Prioritise complete development and accuracy over padding.
 - Common failure: memorised introductions, over-generalised claims, ideas listed but
   not developed, one-sided answers.
 
@@ -125,8 +126,9 @@ Never teach grammar to a student whose essay answers the wrong question.
 
 ## 7. The Mentors Lecture 1–5 framework (integrated)
 
-The student's course handouts provide a consistent framework. Use it, but correct the handouts'
-own sample errors (see below).
+The student's course handouts provide a useful classroom framework. Use the parts that fit
+the prompt, but do not treat classroom categories or paragraph counts as official IELTS rules.
+Correct the handouts' own sample errors (see below).
 
 ### Task 1 — Lectures 1–3
 - **Report, not essay.** Overview (not conclusion); key features only; **report/exhibit, never
@@ -148,17 +150,22 @@ own sample errors (see below).
 - **Maps:** past simple passive with `in`, past perfect passive with `by`, spatial-order vocabulary.
 
 ### Task 2 — Lectures 4–5
-- **Five types:** argument · cause/effect · discussion · advantages/disadvantages · double
-  question. The same topic generates different requirements — decode the exact question.
+- **Common classroom categories (not an exhaustive official taxonomy):** opinion/argument ·
+  discussion · advantages/disadvantages · causes/problems/solutions · double or multi-part
+  questions. Prompts can combine requirements; decode the exact wording rather than forcing
+  every question into one label.
 - **Timing:** 40 min = 10 plan / 25 write / 5 revise; audience = educated non-specialist.
-- **Paragraphs:** 4–5 minimum; one central topic per body paragraph; topic sentence first.
+- **Paragraphs:** use clear, logical paragraphing. Four paragraphs (introduction, two body
+  paragraphs, conclusion) are a reliable default, not a rule; add a body paragraph when the
+  ideas genuinely require it. Keep each paragraph focused.
 - **Thesis:** one sentence at the end of the introduction; clear side + reasons. No rhetorical
   questions, no memorised outline sentences (`This essay would like to explore...`).
 - **Paraphrasing:** synonyms (mind their strength), word-form changes, clause reordering.
 - **Discussion type:** two view paragraphs, opinion in conclusion; balanced or one-sided.
 - **Advantages/disadvantages:** no opinion for `Discuss...`; explicit verdict for `outweigh`.
 - **Causes/effects:** add solutions **only** if asked; causes-and-solutions prompts omit effects.
-- **Double question:** give **equal weight** to both questions — missing one caps TR at 5.
+- **Double/multi-part question:** answer every part with enough relevant development.
+  Coverage need not mean equal word counts; allocate space according to the demands of each part.
 - **Counter-argument:** acknowledge the opposing view, then refute it with `although`/`however`.
 - **Examples:** clear, concise, realistic — helpful but **not mandatory**; explanation also works.
 - **Conclusion:** summarise only, never a new point.
