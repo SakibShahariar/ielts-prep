@@ -59,12 +59,12 @@ Use these as **collocations**, not interchangeable labels: `a significant drawba
 missing a part weakens Task Response, sometimes substantially. Do not assume a fixed
 band cap; develop every required part and make the position clear.
 
-## 5. The 4-paragraph structure + P-E-E-R body paragraphs
+## 5. A reliable 4-paragraph structure + flexible body development
 
 | Paragraph | Job |
 |---|---|
 | **1. Introduction** | Paraphrase the topic + thesis answering **all** parts of the question |
-| **2. Body 1** | One main idea: **Point → Explain → illustrate or show the result where useful** |
+| **2. Body 1** | One main idea: **Point → Explain → add an example or result if it helps** |
 | **3. Body 2** | A second relevant idea or the other side, developed naturally |
 | **4. Conclusion** | Answer the question again; no new ideas |
 
@@ -72,15 +72,17 @@ band cap; develop every required part and make the position clear.
 - *On the one hand, there are clear benefits of using auto rickshaws.*
 - *On the other hand, there are numerous drawbacks of using auto rickshaws.*
 
-**Point connectors:** `primarily` · `firstly` · `moreover` · `furthermore` · `additionally` · `in addition`
-**Result connectors:** `as a result` · `as a consequence` · `consequently` · `hence` · `thus` · `thereby` · `therefore`
+**Useful transitions (use only when the relationship calls for them):** `firstly` · `moreover` · `furthermore` · `in addition` · `as a result` · `consequently` · `therefore`.
 
-⚠️ Use **2–3** result linkers, not four in every paragraph — Band 8 cohesion should be
-almost invisible. Prefer referencing (`this`, `such a risk`, `these costs`).
+Do not aim for a fixed number of linkers. Band 8 cohesion should feel natural; use clear
+reasoning and referencing (`this`, `such a risk`, `these costs`) instead of stacking
+connectors.
 
 ---
 
-## 6. Full Band 8–9 model essay (auto rickshaw prompt)
+## 6. Illustrative high-band-style model essay (auto rickshaw prompt)
+
+This is a teaching example, not an officially scored IELTS script or a guarantee of a band.
 
 Auto rickshaws — three-wheeled motorised vehicles — are a common form of public transport in
 Bangladesh, but their growing numbers have prompted calls for a ban. While they offer
@@ -112,7 +114,7 @@ simply prohibit.
 
 *(≈275 words)*
 
-**Why it is Band 8–9**
+**Features to notice**
 - **TR:** all three prompt questions answered — agreement (qualified), negative judgement, costs outweigh benefits.
 - **CC:** clear progression; paragraphing with one central topic; referencing instead of stacked linkers.
 - **LR:** `manoeuvrable`, `disproportionately`, `two-stroke` avoided, `emissions`, `rigorous licensing regime` — precise and collocation-correct.
