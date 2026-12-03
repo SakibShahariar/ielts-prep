@@ -3,8 +3,8 @@
 > Class 1: auto rickshaws. Class 2: live performances at home, food sponsorship.
 > Class 3: nuclear energy, driving age (discussion type).
 > Transcribed and upgraded against the official Band 8–9 descriptors. The teacher's essay
-> fragments teach good structure but contain grammar and factual slips — a full corrected
-> Band 8–9 model is given below.
+> fragments teach useful structure but contain grammar and factual slips — an illustrative
+> high-band-style model is given below.
 > **Also includes:** a final lecture-backed essay operating system (Lectures 4–5).
 
 ---
@@ -83,7 +83,7 @@ connectors.
 
 ---
 
-## 6. Illustrative high-band-style model essay (auto rickshaw prompt)
+## 6. Illustrative model essay (auto rickshaw topic)
 
 This is a teaching example, not an officially scored IELTS script or a guarantee of a band.
 
