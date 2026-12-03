@@ -56,16 +56,16 @@ Use these as **collocations**, not interchangeable labels: `a significant drawba
 > (iii) Do the advantages of this trend outweigh its disadvantages?
 
 **Do this before writing:** circle every question. One prompt can contain **several** tasks —
-missing one caps Task Response at Band 5. Your thesis must answer all of them, and your
-conclusion must return to them.
+missing a part weakens Task Response, sometimes substantially. Do not assume a fixed
+band cap; develop every required part and make the position clear.
 
 ## 5. The 4-paragraph structure + P-E-E-R body paragraphs
 
 | Paragraph | Job |
 |---|---|
 | **1. Introduction** | Paraphrase the topic + thesis answering **all** parts of the question |
-| **2. Body 1** | One main idea: **Point → Explanation → Example → Result** |
-| **3. Body 2** | Opposing/main second idea, same P-E-E-R pattern |
+| **2. Body 1** | One main idea: **Point → Explain → illustrate or show the result where useful** |
+| **3. Body 2** | A second relevant idea or the other side, developed naturally |
 | **4. Conclusion** | Answer the question again; no new ideas |
 
 **Body openers from your teacher:**
