@@ -502,11 +502,11 @@ start driving, as it enables young adults to become responsible drivers.
 
 ---
 
-> **Companion:** `ielts-writing-lecture4-handout.md` — Mentors Lecture 4 handout: Task 2 question types, band descriptors, thesis statements and essay structures (extracted and upgraded).
+> **Companion:** `reference/ielts-writing-lecture4-handout.md` — Mentors Lecture 4 handout: Task 2 question types, band descriptors, thesis statements and essay structures (extracted and upgraded).
 
 ---
 
-> **Companion:** `ielts-writing-lecture5-handout.md` — Mentors Lecture 5 handout: causes/effects, comparison/contrast, double questions, editing checklist and language patterns (extracted and upgraded).
+> **Companion:** `reference/ielts-writing-lecture5-handout.md` — Mentors Lecture 5 handout: causes/effects, comparison/contrast, double questions, editing checklist and language patterns (extracted and upgraded).
 
 ---
 
@@ -572,7 +572,7 @@ Copied words from the prompt do **not** count towards the word count.
 10. A definite point of view developed.
 11. Every paragraph helps address the task.
 
-**Band 5 diagnostic from the handout:** ideas can be present and still score only 5.0 if the third
+**Class-handout diagnostic:** ideas can be present and still score only 5.0 if the third
 paragraph is short and confusing, linkers are misplaced (`However`, `In addition`), referencing is
 loose (`they`, `it`), vocabulary is basic and grammar has repeated article errors (*a important*).
 
