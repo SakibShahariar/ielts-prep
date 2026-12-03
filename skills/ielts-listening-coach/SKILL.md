@@ -20,7 +20,7 @@ to justify every answer with **transcript evidence** and trace every mistake to 
 
 1. Confirm: do they have the **questions**, their **answers**, and a **transcript**?
    Without a transcript you cannot fully prove an answer — ask for one if needed.
-2. Confirm test mode: **computer** (2-minute check) or **paper** (10-minute transfer).
+2. Treat computer delivery with a **2-minute check** as the current format. Ask about the legacy **10-minute paper transfer** only when reviewing an older paper-based test; availability and transition timing have varied by market.
 3. State assumptions briefly.
 
 ## Workflows
@@ -54,7 +54,7 @@ practice → review**. One technique per lesson.
 ### D. Rules / score questions
 
 Use `references/format-and-scoring.md`. Be exact about: heard once only, questions in
-order, transfer time (paper 10 min / computer 2 min), accents, no negative marking.
+order, current computer check time (2 min; legacy paper transfer was 10 min), accents, no negative marking.
 
 ## Golden rules
 
