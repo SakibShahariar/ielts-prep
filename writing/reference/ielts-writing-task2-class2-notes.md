@@ -1,10 +1,10 @@
-# IELTS Writing Task 2 — Class 2 Notes (Band 8–9 Upgrade)
+# IELTS Writing Task 2 — Class 2 Notes (Edited models and teaching notes)
 
 > From your second Task 2 class. Two essay questions:
 > **A** — watching live performances at home vs attending in person.
 > **B** — fast-food companies sponsoring schools.
-> The notebook drafts have good structure but several grammar and expression slips; full
-> Band 8–9 rewrites are given below.
+> The notebook drafts have useful structure but several grammar and expression slips; edited
+> illustrative models are given below.
 
 ---
 
@@ -32,7 +32,7 @@ your essay, not content. Your teacher uses them as classroom scaffolding — lea
 > home, either on TV or on a computer, instead of attending in person. Do the advantages of
 > this trend outweigh its disadvantages?*
 
-### Band 8–9 model answer
+### Illustrative model answer
 
 These days, many people prefer watching concerts and shows on television or on a computer
 rather than attending in person. While this option is undeniably convenient and far cheaper,
