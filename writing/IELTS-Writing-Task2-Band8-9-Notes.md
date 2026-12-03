@@ -9,29 +9,33 @@
 
 ---
 
-## 1. Exam basics (from the board)
+## 1. Exam basics
 
-- **Essay** of **250+ words**. For Band 8–9 aim for **270–290**.
-- **4 paragraphs.**
-- **No contractions** (`does not`, not `doesn't`) — this is a formal essay, unlike Task 1.
-- **"Any person"** — unlike Task 1, **first person is allowed** to state your opinion
-  (`I believe`, `In my view`, `I would argue`). Avoid constant `I think`, and avoid second
-  person `you` in general arguments.
-- **Opinion** must be clear and sustained — this is a Task Response requirement.
+- **Minimum length:** 250 words. There is no official target of 270–290 words; write enough to answer and develop the task fully while leaving time to check your work.
+- **Timing:** allow roughly 40 minutes for Task 2 because it carries twice the weight of Task 1.
+- **Paragraphing:** a clear introduction, logically organised body paragraphs and a conclusion are a reliable default. Four paragraphs (two body paragraphs) often work well, but paragraph count is not a scoring rule; use the structure that lets you answer the exact prompt fully.
+- **Register:** use a consistent, appropriately formal or neutral academic style. Contractions are usually easy to avoid, but they are not automatically a scoring error.
+- **First person:** it is acceptable to state your position directly when the question asks for it (for example, `I believe`, `In my view`, `I would argue`). Avoid addressing the reader as `you` in general arguments.
+- **Position:** when the prompt asks for an opinion, make it clear and maintain it consistently.
 
-## 2. The seven question types (syllabus on the board)
+## 2. Common Task 2 question families
 
 | Type | What you must do |
 |---|---|
-| Advantage – Disadvantage | Present both sides; usually give a judgement |
-| Agree – Disagree | State your position and degree; defend it throughout |
-| Positive – Negative | Assess whether the development is positive or negative, with reasons |
-| Problem – Solution | Identify problem(s) **and** give matching solution(s) |
-| Cause – Effect | Explain causes and consequences |
-| Discussion type | Discuss both views **and** give your own opinion |
-| Double type | Answer **both** questions fully — a common cap at Band 5 if one is missed |
+| Advantages and disadvantages | Explain both sides. Give an overall opinion only if the wording asks for one. |
+| Outweigh | Compare the significance of both sides and state clearly which is stronger. |
+| Agree / disagree | State your position and degree of agreement; support it throughout. |
+| Positive / negative development | Evaluate the development and make your overall judgement clear. |
+| Problem / solution | Explain the problem(s) and develop relevant, workable solution(s). |
+| Cause / effect | Explain the causes and consequences requested; do not add solutions unless asked. |
+| Discuss both views | Explain both views and give your own opinion when the prompt requests it. |
+| Two-part / double question | Answer both questions directly and develop each sufficiently. Missing a part can substantially weaken Task Response; there is no automatic fixed band cap for one omission. |
 
-## 3. Benefit / drawback vocabulary (from the board)
+## 3. Benefit / drawback vocabulary
+
+For broader Task 2 vocabulary, collocations and grammar patterns, use the [shared vocabulary and connectors reference](ielts-writing-linkers-and-synonyms.md).
+
+
 
 | Benefit | Drawback |
 |---|---|
