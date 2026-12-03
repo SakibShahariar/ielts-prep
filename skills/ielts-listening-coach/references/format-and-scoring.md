@@ -7,8 +7,8 @@ preparation references. Verified November 2026.
 
 - **One test for all candidates.** Academic and GT candidates take the same Listening test with the same scoring.
 - **4 parts, 10 questions each = 40 questions.**
-- **Paper:** the recording lasts about 30 minutes, followed by 10 minutes to transfer answers (about 40 minutes total).
-- **Computer:** the test takes approximately 30–34 minutes, including the final 2-minute check; there is no paper answer-transfer period.
+- **Current computer delivery:** the test takes approximately 30–34 minutes, including the final 2-minute check.
+- **Legacy paper-based delivery:** the recording lasted about 30 minutes, followed by 10 minutes to transfer answers. This is historical guidance for older paper-based sittings.
 - **You hear each recording once only.** No pause, no replay.
 - **Questions follow the order of information** in the recording: answer 1 comes before answer 2.
 - **Accents:** British, Australian, New Zealand and North American, among others.
@@ -35,10 +35,9 @@ completion formats and adding list selection.
 
 ## 3. Transfer / checking time
 
-- **Paper-based:** write answers on the question paper during the recording; at the end you get **10 minutes** to transfer to the answer sheet. Only the answer sheet is marked. When time ends you cannot write another word.
-- **Computer-based:** type answers directly into the computer during the test; at the end you get **2 minutes** to check. The screen then locks.
-- This is the only difference between paper and computer Listening — the test itself is the same.
-- IELTS announced that paper-based testing would end from mid-2026, with exact implementation dates varying by market. Selected markets may offer "Writing on Paper" for the Writing component only.
+- **Current computer-based test:** type answers directly into the computer; at the end you get **2 minutes** to check. The screen then locks.
+- **Legacy paper-based test:** candidates wrote answers on the question paper and received **10 minutes** to transfer them to the answer sheet. Treat this as historical guidance, not the default current format.
+- IELTS announced that paper-based testing would end from mid-2026; exact transition timing varies by market. Selected markets may offer "Writing on Paper" for the Writing component only, while Listening and Reading remain computer-delivered.
 
 ## 4. Raw score → band
 
@@ -72,5 +71,6 @@ For Band 8–9 aim for **35+ correct**, with 38–40 the realistic Band 9 zone.
 - https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening
 - https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-listening
 - https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail
+- https://ielts.org/news-and-insights/updates-to-ielts-test-delivery
 - https://ieltsliz.com/ielts-listening/
 - https://ieltsliz.com/ielts-band-scores/
