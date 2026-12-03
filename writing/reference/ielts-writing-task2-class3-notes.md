@@ -35,18 +35,18 @@ paraphrasing the two views is stronger and more natural.
 
 ### Band 8–9 model answer
 
-Nuclear energy is often presented as a sustainable and comparatively clean solution to the
-world's growing energy needs. While it avoids the depletion of fossil fuels and emits little
-carbon dioxide, I argue that its high costs and serious safety risks mean it is not superior
-to other energy sources.
+Nuclear energy is often presented as a low-carbon way to meet the world's growing energy
+needs. While generating electricity from nuclear power produces very little direct carbon
+dioxide, I argue that its high costs, radioactive waste and potential safety risks mean it is
+not necessarily superior to other energy sources.
 
 On the one hand, I understand why many people advocate building more nuclear power stations.
-Primarily, nuclear power generates electricity without depleting scarce non-renewable resources
-such as coal, oil and gas, which are becoming increasingly limited. As a result, it is widely
-regarded as a promising option for conserving these resources for future generations.
-Furthermore, nuclear plants emit far less carbon dioxide and fewer toxic substances than
-coal-fired plants. By using nuclear resources, countries can reduce the emissions that drive
-global warming.
+Primarily, nuclear power can reduce reliance on fossil fuels such as coal, oil and gas, which
+are finite resources. As a result, it can help diversify a country's energy supply, although
+uranium itself is also a finite resource.
+Furthermore, nuclear plants produce far less carbon dioxide during electricity generation
+than coal-fired plants. By including nuclear power in the energy mix, countries can reduce
+some of the emissions that contribute to climate change.
 
 On the contrary, nuclear energy carries significant dangers. First and foremost, the primary
 concern is the potential for a radiation accident with long-lasting detrimental effects on
@@ -101,10 +101,10 @@ daily life. Hence, being able to drive at 18 allows young people to explore a wi
 opportunities.
 
 On the other hand, some believe that 25 is a more appropriate age for obtaining a licence.
-Primarily, older individuals tend to be more mature and remain calmer in traffic, which
-reduces the likelihood of fatal accidents. Furthermore, many collisions are caused by speeding
-and distraction — problems that are more common among younger drivers. Raising the legal
-driving age to 25 could therefore result in fewer road fatalities. Consequently, governments
+Supporters argue that people in their mid-twenties may, on average, have greater experience
+and maturity than new drivers. They believe that delaying licensing could reduce some risks
+associated with inexperience, although age alone does not determine whether someone is a safe
+driver. Training, enforcement and individual behaviour also matter. Consequently, governments
 would spend less on healthcare, and young people would be less likely to face a tragedy early
 in life.
 
