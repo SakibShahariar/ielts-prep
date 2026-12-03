@@ -13,10 +13,10 @@ For **"Discuss both views and give your opinion"**, the structure is different f
 
 | Paragraph | Rule |
 |---|---|
-| **1. Introduction** | Paraphrase **both** views. **No opinion here.** |
+| **1. Introduction** | Introduce the issue and paraphrase the two views; you may state your position here if it is clear and remains consistent. |
 | **2. Body 1** | View 1 — topic sentence + Point → Explanation → Example → Result |
 | **3. Body 2** | View 2 — same structure |
-| **4. Conclusion** | Conclusion word → your opinion → `view 1 → view 2 → view 1` → `not only... but also` / `as well as` → suggestion |
+| **4. Conclusion** | Summarise the key contrast and make your opinion clear if the prompt asks for it. Do not force a fixed sequence of views, paired conjunctions or an extra suggestion. |
 
 Useful twist words for linking the two views: `that` · `however` · `whereas`.
 
@@ -150,12 +150,12 @@ start driving, as it enables young adults to become responsible drivers.
 
 ## 5. Band 8–9 checklist
 
-- [ ] For discussion type, **no opinion in paragraph 1**
+- [ ] For discussion type, address both views and make your own position clear; it may appear in the introduction and/or conclusion
 - [ ] Both views given a full body paragraph with Point → Explanation → Example → Result
-- [ ] Opinion in the conclusion: view 1 → view 2 → view 1
+- [ ] Opinion is clear and consistent throughout; the conclusion reinforces it without introducing a new argument
 - [ ] Exact question answered (`to what extent` → degree of agreement; `discuss both` → both views)
 - [ ] Examples specific (`Fukushima 2011`, `rural areas with limited buses/trains`)
 - [ ] Precise collocations (`deplete resources`, `long-lasting detrimental effects`, `road fatalities`)
 - [ ] Majority of sentences error-free — no `some believes`, `letting... to drive`, fragments
 - [ ] No meta-commentary lines
-- [ ] 265–285 words, 4 paragraphs
+- [ ] At least 250 words; paragraphing is clear and appropriate to the prompt
