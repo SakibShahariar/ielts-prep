@@ -25,7 +25,8 @@
 ## Chapter 1 — Format
 
 - **4 parts, 10 questions each = 40 questions.**
-- **Recording ≈ 30 minutes; total test ≈ 40 minutes** including transfer/checking time.
+- **Paper:** recording ≈ 30 minutes, followed by 10 minutes to transfer answers (≈ 40 minutes total).
+- **Computer:** the test takes approximately 30–34 minutes, including the final 2-minute check; there is no paper answer-transfer period.
 - **You hear everything once only.** No pause, no replay.
 - **Questions follow the order of the recording** — answer 1 comes before answer 2, always.
 - **Different accents:** British, Australian, New Zealand and North American, among others.
@@ -63,7 +64,7 @@ plural or spelling error is the difference between 8 and 9.
 | **Computer** | Type answers directly into the computer | **2 minutes** to check; then the screen locks |
 
 - The test itself is identical — only answer entry differs.
-- From mid-2026 IELTS is computer-delivered in most markets, so expect **2 minutes** to check.
+- IELTS announced that paper-based testing would end from mid-2026, with exact implementation dates varying by market. For computer Listening, expect the final **2-minute check**.
 - Use that time for spelling, plurals and word limits — not for re-thinking answers.
 - There is **no example answer** at the start of the recording in the current format.
 
