@@ -162,4 +162,4 @@ maximise their profits.
 - [ ] Precise collocations (`outweigh the drawbacks`, `undermine the mission`, `instil habits`)
 - [ ] Majority of sentences error-free; no `super`, `do not surpass`, `far consequential`
 - [ ] No meta-commentary lines about "elaborating" or "arriving at a conclusion"
-- [ ] 265–285 words, 4 paragraphs
+- [ ] At least 250 words; paragraphing is clear and appropriate to the prompt
