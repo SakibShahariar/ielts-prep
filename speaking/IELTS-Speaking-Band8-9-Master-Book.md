@@ -322,29 +322,29 @@ colours, happiness, skills, memories, places, people.
 
 ## Chapter 16 — Self-assessment
 
-Record a full 3-part mock. Score each criterion 1–9 using the descriptors in Chapter 3.
-Be strict:
-- Did any hesitation occur because you searched for a word or grammar? → FC below 9.
-- Were the majority of sentences error-free? → GRA 8+.
-- Did you use idiomatic language *accurately* and *sustainably*? → LR 8+.
-- Could you be understood **effortlessly**, without any accent effect? → Pron 9.
+Record a full three-part mock and assess the four criteria against the descriptors in Chapter 3.
+Treat self-assessment as an estimate, not an official score. Use these evidence checks:
+- **Fluency & Coherence:** listen for continuity, relevant development, repetition, self-correction and the reasons for pauses.
+- **Lexical Resource:** note range, precision, collocation, appropriacy and effective paraphrase.
+- **Grammar:** inspect the transcript for range, accuracy and recurring errors; a majority of error-free sentences is relevant to Band 8, but is not a score by itself.
+- **Pronunciation:** listen for intelligibility, sounds, word stress, rhythm, connected speech and intonation. Do not equate a particular accent with a lower score.
 
-Average the four criteria across all three parts for your predicted band.
+The four criteria are weighted equally. Judge performance across the whole test rather than assigning a separate official band to each part.
 
 ## Chapter 17 — Mock test routine
 
-1. Record the whole test, with proper timing (1 min prep in Part 2).
-2. Transcribe one answer verbatim — you cannot judge Fluency or Pronunciation from memory.
-3. Grade each criterion with evidence from the transcript.
-4. Pick the single lowest criterion and set one drill for the week.
-5. Re-record the same answer after a week and compare.
+1. Record the whole test, with proper timing (1 minute of preparation in Part 2).
+2. Listen to the recording first and assess Fluency & Coherence and Pronunciation from the audio.
+3. Transcribe one answer verbatim to inspect vocabulary, grammar and recurring language errors.
+4. Grade each criterion separately using specific evidence; a transcript alone cannot establish fluency or pronunciation.
+5. Pick the weakest supported area, set one drill for the week, then re-record and compare.
 
 ## Chapter 18 — Four-week plan to Band 8–9
 
 - **Week 1:** Part 1 — 10 topics, daily 2-minute recordings; focus on Answer→Reason→Example.
 - **Week 2:** Part 2 — 10 cue cards, strict 1-min prep and 2-min talk; focus on covering all bullets.
 - **Week 3:** Part 3 — 10 abstract questions; focus on position→explanation→example→nuance.
-- **Week 4:** 3 full mocks, transcribed and graded; fix the weakest criterion; pronunciation drills daily.
+- **Week 4:** 3 full mocks; assess fluency and pronunciation from recordings, use transcripts to check language, and practise the weakest criterion daily.
 
 ---
 
