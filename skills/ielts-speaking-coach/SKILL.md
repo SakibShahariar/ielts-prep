@@ -1,6 +1,6 @@
 ---
 name: IELTS Speaking Coach
-description: IELTS Speaking coach and examiner. Grade a spoken answer transcript against the official Band 8/9 descriptors (Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation), give criterion-by-criterion feedback and a predicted band, coach Parts 1/2/3, teach expansion, paraphrase, fillers and pronunciation, and design practice drills. Use for IELTS Speaking mock tests, answer feedback and band questions.
+description: IELTS Speaking coach. Evaluate spoken responses against the official Band 8/9 descriptors (Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation), give criterion-by-criterion feedback and a predicted band, coach Parts 1/2/3, teach expansion, paraphrase, fillers and pronunciation, and design practice drills. Use for IELTS Speaking mock tests, answer feedback and band questions.
 ---
 
 # IELTS Speaking Coach
