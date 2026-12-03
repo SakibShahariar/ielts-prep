@@ -24,7 +24,8 @@ ielts-prep/
 - `IELTS-Writing-Task1-Band8-9-Notes.md` — master file: all Task 1 classes, synonym bank
 - `IELTS-Writing-Task2-Band8-9-Notes.md` — consolidated master file: Task 2 classes 1–3
 - `ielts-writing-task2-class2-notes.md` and `ielts-writing-task2-class3-notes.md` — standalone class notes retained alongside the consolidated master
-- `task1-templates-by-type.md` — one fixed frame plus type-specific language
+- `IELTS-Exam-Day-Memorisation-Templates.md` — the single memorisation template for Task 1 and the single memorisation template for Task 2
+- `task1-templates-by-type.md` — Task 1 visual-type examples and detailed language reference
 - `ielts-writing-linkers-and-synonyms.md` — linkers and adjective/adverb tables
 - `task1-model-answers-practice.md` — full Band 8–9 model essays
 - `ielts-writing-lecture1-handout.md` — Mentors Lecture 1 handout, extracted and upgraded
