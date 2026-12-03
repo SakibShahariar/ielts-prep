@@ -1,76 +1,72 @@
 # IELTS Prep — Band 8–9
 
-A collection of IELTS study notes and the OpenCode skills built to support them.
-Target band: **8–9** (not merely 8+).
+A structured IELTS study repository with four skill guides, a progressive grammar course and companion OpenCode coaching skills.
 
-## Structure
+**Target:** develop the skills needed for Band 8–9 through accurate practice—not memorised essays or unnecessarily complicated vocabulary.
 
-```
-ielts-prep/
-├── grammar/     Progressive grammar course, diagnostic practice and answer keys
-├── writing/     Task 1 (classes 1–4), Task 2 (classes 1–3), templates, linkers, model answers
-├── reading/     Reading master book (all question types)
-├── listening/   Listening master book (all question types)
-├── speaking/    Speaking master book (all three parts)
-└── skills/      Mirrors of the four OpenCode skills
-```
+## Start here
 
-## What is where
+Choose one skill and follow its recommended study path. Each section has one main master resource; you do not need to read every supporting file.
 
-### grammar/
-- `IELTS-Grammar-Master-Book.md` — progressive grammar course covering sentence structure, agreement, countability, articles, prepositions, tense, clauses, punctuation, IELTS task grammar, editing and practice exercises. This is a living resource and will be expanded with new lessons and review sets.
+| Skill | Main resource | Focus |
+|---|---|---|
+| Writing | [Writing study guide](writing/README.md) | Task 1, Task 2, exam-day structures, vocabulary and practice |
+| Grammar | [Grammar master book](grammar/IELTS-Grammar-Master-Book.md) | Sentence structure, articles, agreement, countability, prepositions and editing |
+| Reading | [Reading master book](reading/IELTS-Reading-Band8-9-Master-Book.md) | Question types, passage evidence and answer review |
+| Listening | [Listening master book](listening/IELTS-Listening-Band8-9-Master-Book.md) | Question types, prediction, listening strategies and transcript review |
+| Speaking | [Speaking master book](speaking/IELTS-Speaking-Band8-9-Master-Book.md) | Parts 1–3, fluency, vocabulary and pronunciation |
 
-### writing/
-- `IELTS-Writing-Task1-Band8-9-Notes.md` — master file: all Task 1 classes, synonym bank
-- `IELTS-Writing-Task2-Band8-9-Notes.md` — consolidated master file: Task 2 classes 1–3
-- `ielts-writing-task2-class2-notes.md` and `ielts-writing-task2-class3-notes.md` — standalone class notes retained alongside the consolidated master
-- `IELTS-Exam-Day-Memorisation-Templates.md` — the single memorisation template for Task 1 and the single memorisation template for Task 2
-- `task1-templates-by-type.md` — Task 1 visual-type examples and detailed language reference
-- `ielts-writing-linkers-and-synonyms.md` — linkers and adjective/adverb tables
-- `task1-model-answers-practice.md` — full Band 8–9 model essays
-- `ielts-writing-lecture1-handout.md` — Mentors Lecture 1 handout, extracted and upgraded
-- `ielts-writing-lecture2-handout.md` — Mentors Lecture 2 handout, line graphs/tables/data language
-- `ielts-writing-lecture3-handout.md` — Mentors Lecture 3 handout, processes/maps/body language
-- `ielts-writing-lecture4-handout.md` — Mentors Lecture 4 handout, Task 2 types/band descriptors/thesis
-- `ielts-writing-lecture5-handout.md` — Mentors Lecture 5 handout, causes/effects, double questions, editing/language
-- `archive/` — older duplicate per-class files, kept for reference
+## Recommended way to study
 
-### reading/, listening/, speaking/
-One master Band 8–9 book per section, each built from official IELTS sources.
+1. Choose the skill you are practising.
+2. Read its main guide rather than jumping between multiple notes.
+3. Complete a timed exercise.
+4. Review errors and record recurring weaknesses.
+5. Revisit only the supporting reference that addresses those weaknesses.
 
-### skills/
-- `ielts-writing-teacher` — grades essay responses against the descriptors and uses the grammar course to diagnose recurring accuracy problems
-- `ielts-reading-coach` — reviews answers with passage evidence
-- `ielts-listening-coach` — reviews answers with transcript evidence
-- `ielts-speaking-coach` — grades spoken answers against the official Band 8/9 descriptors
+For Writing, the [Writing study guide](writing/README.md) identifies the five core resources and explains when to use the additional lesson notes.
 
-## Working locally
+## OpenCode coaching skills
 
-The four study folders are available at their original short paths via symlinks:
+The `skills/` directory contains repository copies of four coaching skills:
 
-```
-~/ielts-writing  ->  ielts-prep/writing
-~/ielts-reading  ->  ielts-prep/reading
-~/ielts-listening ->  ielts-prep/listening
-~/ielts-speaking ->  ielts-prep/speaking
+- `ielts-writing-teacher` — evaluates writing against IELTS criteria and diagnoses recurring language issues.
+- `ielts-reading-coach` — reviews answers using passage evidence.
+- `ielts-listening-coach` — reviews answers using transcript evidence.
+- `ielts-speaking-coach` — reviews spoken responses against IELTS speaking criteria.
+
+These are skill definitions and supporting references, not additional study books.
+
+## Local setup
+
+The four study folders can be exposed at their original short paths through symlinks:
+
+```text
+~/ielts-writing   -> ielts-prep/writing
+~/ielts-reading   -> ielts-prep/reading
+~/ielts-listening -> ielts-prep/listening
+~/ielts-speaking  -> ielts-prep/speaking
 ```
 
-Edits made through those paths are made directly inside the repo — no manual copying needed.
+Edits through these symlinks are edits to the repository itself.
 
-**Skills are different.** OpenCode loads skills from `~/.config/opencode/skills/`. The copies
-in `skills/` are a mirror. After changing a skill locally, sync it with:
+OpenCode loads skills from `~/.config/opencode/skills/`. The copies in `skills/` are repository mirrors. After editing a local skill, sync it from the repository root:
 
-```bash
-cd ~/ielts-prep
+```fish
 cp -r ~/.config/opencode/skills/<skill-name> skills/
-git add -A && git commit -m "Update <skill-name> skill" && git push
+git add -A
+git commit -m "Update <skill-name> skill"
+git push
 ```
 
-## Status
+## Repository organisation
 
-- Grammar: first 16-unit master course and diagnostic practice set added; ongoing expansion planned
-- Task 1 classes 1–4: captured and upgraded to Band 8–9
-- Task 2 classes 1–3: captured and consolidated; further classes may be added
-- Reading, Listening, Speaking: complete master books
+- `writing/`, `grammar/`, `reading/`, `listening/`, `speaking/` — learner-facing study material.
+- `skills/` — OpenCode coaching skill definitions and their references/templates.
+- Supporting lesson notes and archived copies are retained where they provide original examples or historical context. They are not all required reading.
 
-All model answers are for learning patterns — never memorise them in the exam.
+## Study principle
+
+**Understand → practise → review → correct → repeat.**
+
+A high band depends on answering the task accurately and communicating clearly. Vocabulary range and complex grammar help only when they are used naturally and correctly. Model answers are for analysis; do not memorise them as complete essays.
