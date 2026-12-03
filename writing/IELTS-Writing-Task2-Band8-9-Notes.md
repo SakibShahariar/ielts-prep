@@ -101,11 +101,10 @@ low, so people on modest incomes can afford door-to-door transport that would ot
 unavailable to them. For these reasons, many commuters regard the vehicles as a practical
 solution to urban mobility problems.
 
-On the other hand, the drawbacks are more serious. Primarily, auto rickshaws are involved in a
-disproportionately high number of road accidents, largely because many drivers lack formal
-training and vehicles are poorly maintained. Furthermore, their engines consume substantial
-quantities of fuel and emit heavy pollutants, which worsens air quality in already congested
-cities. Moreover, the noise and emissions affect pedestrians and cyclists, who bear the costs
+On the other hand, the drawbacks are more serious. Primarily, auto rickshaws can pose serious safety risks when drivers lack adequate training
+or vehicles are poorly maintained. Furthermore, fuel-powered models produce exhaust emissions,
+which can worsen air quality in already congested cities. The scale of these risks depends on
+vehicle condition, fuel type, driver training and local regulation. Moreover, the noise and emissions affect pedestrians and cyclists, who bear the costs
 without receiving any of the benefits. These problems affect the whole community, whereas the
 advantages mainly benefit individual passengers.
 
@@ -118,9 +117,9 @@ simply prohibit.
 *(≈275 words)*
 
 **Features to notice**
-- **TR:** all three prompt questions answered — agreement (qualified), negative judgement, costs outweigh benefits.
+- **TR:** this model combines an opinion with a negative evaluation and an outweigh judgement for teaching purposes. In an actual exam, answer only the instruction or instructions in the prompt you receive.
 - **CC:** clear progression; paragraphing with one central topic; referencing instead of stacked linkers.
-- **LR:** `manoeuvrable`, `disproportionately`, `two-stroke` avoided, `emissions`, `rigorous licensing regime` — precise and collocation-correct.
+- **LR:** `manoeuvrable`, `emissions`, `rigorous licensing regime` — precise and collocation-correct.
 - **GRA:** complex structures used accurately — concessives, relative clauses, `whereas`, conditionals; majority error-free.
 
 ---
