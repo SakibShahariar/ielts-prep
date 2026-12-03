@@ -500,7 +500,7 @@ start driving, as it enables young adults to become responsible drivers.
 - [ ] Precise collocations (`deplete resources`, `long-lasting detrimental effects`, `road fatalities`)
 - [ ] Majority of sentences error-free — no `some believes`, `letting... to drive`, fragments
 - [ ] No meta-commentary lines
-- [ ] 265–285 words, 4 paragraphs
+- [ ] At least 250 words; paragraphing is clear and appropriate to the prompt
 
 ---
 
