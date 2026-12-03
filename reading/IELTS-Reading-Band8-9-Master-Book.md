@@ -47,14 +47,15 @@ IELTS publishes **average** marks needed at each band; exact cut-offs vary sligh
 
 | Band | Academic (avg. correct) | GT (avg. correct) |
 |---|---|---|
-| 5 | 15 | 4 |
-| 6 | 23 | 5 |
-| 7 | 30 | 6 |
-| 8 | 35 | 7 |
-| 9 | ~39–40 (approx.) | ~39–40 (approx.) |
+| 4 | — | 15 |
+| 5 | 15 | 23 |
+| 6 | 23 | 30 |
+| 7 | 30 | 35 |
+| 8 | 35 | Not listed as a fixed average |
+| 9 | ~39–40 (near-perfect; approximate) | Near-perfect; no fixed average published |
 
-- GT usually needs **more** correct answers for the same band because its texts are easier.
-- Band 9 is typically around 39–40 correct, but IELTS does not publish a fixed average here.
+- GT usually needs **more** correct answers for the same band because its texts are generally less complex.
+- IELTS publishes average marks through Band 8 for Academic and Band 7 for GT in its current summary table. Treat Band 9 estimates as approximate; exact raw-score boundaries vary by test version.
 - For **Band 8** aim for ~35+ correct; for **Band 9** aim for ~39–40 correct. Leave no blanks.
 
 ## Chapter 3 — Answer-form rules (memorise these)
