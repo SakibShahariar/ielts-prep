@@ -174,13 +174,13 @@ them with referencing. One specific example that is fully explained is worth thr
 
 ---
 
-# IELTS Writing Task 2 — Class 2 Notes (Band 8–9 Upgrade)
+# IELTS Writing Task 2 — Class 2 Notes (Edited models and teaching notes)
 
 > From your second Task 2 class. Two essay questions:
 > **A** — watching live performances at home vs attending in person.
 > **B** — fast-food companies sponsoring schools.
-> The notebook drafts have good structure but several grammar and expression slips; full
-> Band 8–9 rewrites are given below.
+> The notebook drafts have useful structure but several grammar and expression slips; edited
+> illustrative models are given below.
 
 ---
 
@@ -208,7 +208,7 @@ your essay, not content. Your teacher uses them as classroom scaffolding — lea
 > home, either on TV or on a computer, instead of attending in person. Do the advantages of
 > this trend outweigh its disadvantages?*
 
-### Band 8–9 model answer
+### Illustrative model answer
 
 These days, many people prefer watching concerts and shows on television or on a computer
 rather than attending in person. While this option is undeniably convenient and far cheaper,
@@ -281,9 +281,9 @@ services that reduce the logistical burden on school administrators. The school 
 more on academic management while ensuring a consistent food supply for the student body.
 
 On the other hand, multiple drawbacks are associated with this trend. First and foremost,
-children need access to healthy food in order to grow and learn effectively. Studies indicate
-that students who consume excessive sugar and fat struggle to concentrate in class, so
-introducing junk food into schools contradicts children's nutritional needs. Furthermore,
+children need access to healthy food as part of their overall wellbeing. Promoting food that
+is high in sugar, salt or unhealthy fats can normalise poor eating habits and make healthier
+choices less appealing. This undermines the school's role in supporting students' wellbeing. Furthermore,
 daily exposure to these brands can instil poor eating habits and encourage impulsive purchasing
 decisions. Consequently, such behaviour may lead to health problems such as obesity and
 diabetes later in life.
@@ -342,12 +342,12 @@ maximise their profits.
 
 ---
 
-# IELTS Writing Task 2 — Class 3 Notes (Band 8–9 Upgrade)
+# IELTS Writing Task 2 — Class 3 Notes (Edited models and teaching notes)
 
 > From your third Task 2 class. Two question types:
 > **A** — "To what extent do you agree or disagree?" (nuclear energy).
 > **B** — **Discussion type**: "Discuss both views and give your opinion" (driving age).
-> The notebook drafts have strong ideas but several grammar slips; full Band 8–9 rewrites follow.
+> The notebook drafts have strong ideas but several grammar slips; edited illustrative models follow.
 
 ---
 
@@ -379,18 +379,18 @@ paraphrasing the two views is stronger and more natural.
 
 ### Band 8–9 model answer
 
-Nuclear energy is often presented as a sustainable and comparatively clean solution to the
-world's growing energy needs. While it avoids the depletion of fossil fuels and emits little
-carbon dioxide, I argue that its high costs and serious safety risks mean it is not superior
-to other energy sources.
+Nuclear energy is often presented as a low-carbon way to meet the world's growing energy
+needs. While generating electricity from nuclear power produces very little direct carbon
+dioxide, I argue that its high costs, radioactive waste and potential safety risks mean it is
+not necessarily superior to other energy sources.
 
 On the one hand, I understand why many people advocate building more nuclear power stations.
-Primarily, nuclear power generates electricity without depleting scarce non-renewable resources
-such as coal, oil and gas, which are becoming increasingly limited. As a result, it is widely
-regarded as a promising option for conserving these resources for future generations.
-Furthermore, nuclear plants emit far less carbon dioxide and fewer toxic substances than
-coal-fired plants. By using nuclear resources, countries can reduce the emissions that drive
-global warming.
+Primarily, nuclear power can reduce reliance on fossil fuels such as coal, oil and gas, which
+are finite resources. As a result, it can help diversify a country's energy supply, although
+uranium itself is also a finite resource.
+Furthermore, nuclear plants produce far less carbon dioxide during electricity generation
+than coal-fired plants. By including nuclear power in the energy mix, countries can reduce
+some of the emissions that contribute to climate change.
 
 On the contrary, nuclear energy carries significant dangers. First and foremost, the primary
 concern is the potential for a radiation accident with long-lasting detrimental effects on
@@ -445,10 +445,10 @@ daily life. Hence, being able to drive at 18 allows young people to explore a wi
 opportunities.
 
 On the other hand, some believe that 25 is a more appropriate age for obtaining a licence.
-Primarily, older individuals tend to be more mature and remain calmer in traffic, which
-reduces the likelihood of fatal accidents. Furthermore, many collisions are caused by speeding
-and distraction — problems that are more common among younger drivers. Raising the legal
-driving age to 25 could therefore result in fewer road fatalities. Consequently, governments
+Supporters argue that people in their mid-twenties may, on average, have greater experience
+and maturity than new drivers. They believe that delaying licensing could reduce some risks
+associated with inexperience, although age alone does not determine whether someone is a safe
+driver. Training, enforcement and individual behaviour also matter. Consequently, governments
 would spend less on healthcare, and young people would be less likely to face a tragedy early
 in life.
 
