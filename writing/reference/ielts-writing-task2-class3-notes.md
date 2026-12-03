@@ -1,9 +1,9 @@
-# IELTS Writing Task 2 — Class 3 Notes (Band 8–9 Upgrade)
+# IELTS Writing Task 2 — Class 3 Notes (Edited models and teaching notes)
 
 > From your third Task 2 class. Two question types:
 > **A** — "To what extent do you agree or disagree?" (nuclear energy).
 > **B** — **Discussion type**: "Discuss both views and give your opinion" (driving age).
-> The notebook drafts have strong ideas but several grammar slips; full Band 8–9 rewrites follow.
+> The notebook drafts have strong ideas but several grammar slips; edited illustrative models follow.
 
 ---
 
@@ -33,7 +33,7 @@ paraphrasing the two views is stronger and more natural.
 > *Nuclear energy is better than other energy resources in meeting the ever-increasing needs
 > of the globe. To what extent do you agree or disagree?*
 
-### Band 8–9 model answer
+### Illustrative model answer
 
 Nuclear energy is often presented as a low-carbon way to meet the world's growing energy
 needs. While generating electricity from nuclear power produces very little direct carbon
