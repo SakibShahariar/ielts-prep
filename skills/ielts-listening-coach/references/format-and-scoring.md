@@ -7,7 +7,8 @@ preparation references. Verified November 2026.
 
 - **One test for all candidates.** Academic and GT candidates take the same Listening test with the same scoring.
 - **4 parts, 10 questions each = 40 questions.**
-- **Recording lasts about 30 minutes; total test time about 40 minutes** (including transfer/checking time).
+- **Paper:** the recording lasts about 30 minutes, followed by 10 minutes to transfer answers (about 40 minutes total).
+- **Computer:** the test takes approximately 30–34 minutes, including the final 2-minute check; there is no paper answer-transfer period.
 - **You hear each recording once only.** No pause, no replay.
 - **Questions follow the order of information** in the recording: answer 1 comes before answer 2.
 - **Accents:** British, Australian, New Zealand and North American, among others.
@@ -37,7 +38,7 @@ completion formats and adding list selection.
 - **Paper-based:** write answers on the question paper during the recording; at the end you get **10 minutes** to transfer to the answer sheet. Only the answer sheet is marked. When time ends you cannot write another word.
 - **Computer-based:** type answers directly into the computer during the test; at the end you get **2 minutes** to check. The screen then locks.
 - This is the only difference between paper and computer Listening — the test itself is the same.
-- From mid-2026 IELTS is computer-delivered only in most markets (with "Writing on Paper" available in selected markets for Writing only).
+- IELTS announced that paper-based testing would end from mid-2026, with exact implementation dates varying by market. Selected markets may offer "Writing on Paper" for the Writing component only.
 
 ## 4. Raw score → band
 
