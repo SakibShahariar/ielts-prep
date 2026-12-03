@@ -1,13 +1,13 @@
 # IELTS Prep — Band 8–9
 
-Private collection of IELTS study notes and the OpenCode skills built to support them.
+A collection of IELTS study notes and the OpenCode skills built to support them.
 Target band: **8–9** (not merely 8+).
 
 ## Structure
 
 ```
 ielts-prep/
-├── writing/     Task 1 (classes 1–4), Task 2 (class 1), templates, linkers, model answers
+├── writing/     Task 1 (classes 1–4), Task 2 (classes 1–3), templates, linkers, model answers
 ├── reading/     Reading master book (all question types)
 ├── listening/   Listening master book (all question types)
 ├── speaking/    Speaking master book (all three parts)
@@ -18,7 +18,8 @@ ielts-prep/
 
 ### writing/
 - `IELTS-Writing-Task1-Band8-9-Notes.md` — master file: all Task 1 classes, synonym bank
-- `IELTS-Writing-Task2-Band8-9-Notes.md` — master file: Task 2 class 1 (more classes to come)
+- `IELTS-Writing-Task2-Band8-9-Notes.md` — consolidated master file: Task 2 classes 1–3
+- `ielts-writing-task2-class2-notes.md` and `ielts-writing-task2-class3-notes.md` — standalone class notes retained alongside the consolidated master
 - `task1-templates-by-type.md` — one fixed frame plus type-specific language
 - `ielts-writing-linkers-and-synonyms.md` — linkers and adjective/adverb tables
 - `task1-model-answers-practice.md` — full Band 8–9 model essays
@@ -63,7 +64,7 @@ git add -A && git commit -m "Update <skill-name> skill" && git push
 ## Status
 
 - Task 1 classes 1–4: captured and upgraded to Band 8–9
-- Task 2 classes 1–3: captured; further classes expected
+- Task 2 classes 1–3: captured and consolidated; further classes may be added
 - Reading, Listening, Speaking: complete master books
 
 All model answers are for learning patterns — never memorise them in the exam.
