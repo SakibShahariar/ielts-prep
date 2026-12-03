@@ -43,7 +43,7 @@
 ## 1. Exam mechanics (from your teacher, upgraded)
 
 - **Time:** 20 minutes. **Minimum:** 150 words.
-- **Band 8–9 target:** **165–185 words.** There is no penalty for writing more, but you need enough data to illustrate key features. Padding lowers LR quality.
+- **Length:** write at least 150 words. There is no required target range above the minimum; use enough detail to cover the key features clearly without padding.
 - **Format:** **4 paragraphs** — Introduction · Overview · Body 1 · Body 2. Paragraphing only becomes a scoring factor at Bands 8–9, so make paragraph boundaries clean and purposeful.
 - **Full connected text only.** No bullets, notes, sub-headings, greeting or sign-off.
 - **Register:** formal / impersonal. **No contractions** (`does not`, not `doesn't`).
@@ -72,7 +72,7 @@
 | **4. Body 2** | Second trend/group: partial trends → exceptions → approximation | 55–65 | ~6 min |
 | Check | Articles, agreement, punctuation, spelling | — | ~3 min |
 
-Plan before writing: **3 minutes** to identify the 2–3 key features and the overview. A wrong overview caps you at Band 5, so this is the highest-value three minutes in the exam.
+Plan before writing: spend a few minutes identifying the 2–3 key features and the overview. A missing or unclear overview is a serious Task Achievement weakness; assess it against the full descriptor rather than applying an automatic band cap.
 
 ---
 
