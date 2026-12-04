@@ -88,7 +88,7 @@ outweigh the drawbacks. Ultimately, the preference depends on the individual's p
 > companies and restaurants now tie up with schools to endorse their products. Do you think
 > this is a positive or negative development?*
 
-### Band 8–9 model answer
+### Illustrative model answer (not officially scored)
 
 Nowadays, marketing has left no stone unturned in its effort to entice customers, and
 fast-food companies increasingly partner with schools to promote their products. Although
