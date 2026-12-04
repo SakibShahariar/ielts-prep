@@ -13,7 +13,7 @@ Choose one skill and follow its recommended study path. Each section has one mai
 | Writing | [Writing study guide](writing/README.md) | Task 1, Task 2, exam-day structures, vocabulary and practice |
 | Grammar | [Grammar master book](grammar/IELTS-Grammar-Master-Book.md) | Sentence structure, articles, agreement, countability, prepositions and editing |
 | Reading | [Reading master book](reading/IELTS-Reading-Band8-9-Master-Book.md) | Question types, passage evidence and answer review |
-| Listening | [Listening master book](listening/IELTS-Listening-Band8-9-Master-Book.md) | Question types, prediction, listening strategies and transcript review |
+| Listening | [Listening master book](listening/IELTS-Listening-Band8-9-Master-Book.md) · [Audio-backed practice resources](listening/IELTS-Listening-Audio-Practice-Resources.md) | Question types, prediction, real recordings, answer keys and transcript review |
 | Speaking | [Speaking master book](speaking/IELTS-Speaking-Band8-9-Master-Book.md) | Parts 1–3, fluency, vocabulary and pronunciation |
 
 ## Recommended way to study
