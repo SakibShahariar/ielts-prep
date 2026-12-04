@@ -95,7 +95,9 @@ T/F/NG vs Y/N/NG are counted separately here):
 
 | Answers FOLLOW passage order | Answers DO NOT follow passage order |
 |---|---|
-| T/F/NG · Y/N/NG · multiple choice · list selection · sentence completion · summary completion · short answer · matching sentence endings (beginnings) | Matching headings · matching information (paragraphs) · matching features/classification · flow-chart completion · diagram labels |
+| T/F/NG · Y/N/NG · multiple choice · list selection · sentence completion · summary completion · short answer · matching sentence endings (beginnings) | Matching headings · matching information (paragraphs) · matching features/classification |
+
+Flow-chart and diagram tasks depend on how the information is organised. Their answers may follow the passage's sequence, but the visual layout or process order can make the sequence less predictable; use the text evidence and the arrows/labels rather than assuming a fixed rule.
 
 Use this to narrow your search area. If answers follow order, once you find Q2 you know Q3
 is below it — never search backwards.
@@ -585,8 +587,7 @@ gap identified in your error log rather than doing more full tests.
 
 **Before every question set:** instructions → word limit → reuse rules → answer labels.
 
-**Order rule:** order for T/F/NG, Y/N/NG, multiple choice, sentence/summary/short answer;
-no order for headings, paragraph matching, features, flow charts, diagrams.
+**Order rule:** many question sets (including T/F/NG, Y/N/NG, multiple choice and completion tasks) follow passage order; headings, paragraph matching and features do not. Flow charts and diagrams can vary—follow the passage evidence and the visual structure.
 
 **T/F/NG:** whole meaning present → True; passage contradicts → False; whole meaning absent → Not Given.
 
