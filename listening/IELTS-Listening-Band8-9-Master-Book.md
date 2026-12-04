@@ -95,7 +95,7 @@ Six official types; ten practical types after splitting completion formats:
 9. Matching sentence endings
 10. Classification / categorization
 
-**All answers follow the order of the recording.** Use this as your compass.
+**Most question sets follow the order of the recording.** Use this as your compass, but do not treat it as an absolute guarantee—particularly when matching or classification tasks require you to track several speakers or options.
 
 ---
 
@@ -242,7 +242,7 @@ in the stem.
 **What it asks:** match items (people, places, opinions) to a list of options.
 
 **How to face it:** read the list and the items; predict; listen for names and opinions;
-answers follow order.
+use the recording's sequence as a guide, while checking each match against the speaker and meaning.
 
 **Trick:** there are usually **more options than questions** — use each once unless told otherwise.
 
