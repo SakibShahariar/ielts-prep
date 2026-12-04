@@ -79,8 +79,10 @@ paragraph information and matching features. Always read the instructions.
 
 ## Fast reference: order of answers
 
-| Answers FOLLOW passage order | Answers DO NOT follow passage order |
+| Usually follow passage order | Do not follow passage order |
 |---|---|
-| T/F/NG, Y/N/NG, multiple choice, list selection, sentence completion, summary completion, short answer, matching sentence endings (beginnings) | Matching headings, matching information (paragraphs), matching features/classification, flow-chart completion, diagram labels |
+| T/F/NG, Y/N/NG, multiple choice, list selection, sentence completion, summary completion, short answer, matching sentence endings (beginnings) | Matching headings, matching information (paragraphs), matching features/classification |
+
+Flow-chart and diagram tasks vary with the passage and visual layout. Their answers may follow the passage sequence, but the process or diagram order can make them less predictable; follow the arrows and verify each label against the text.
 
 Use the "follows order" rule to narrow your search area and save time.
