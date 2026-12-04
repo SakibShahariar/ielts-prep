@@ -26,14 +26,16 @@ official score is the average across the whole test.")*
 - Descriptor wording that applies:
 - What would raise it:
 
-**Pronunciation — Band ___**
-- Evidence (chunking, rhythm/stress, intonation, word clarity, accent effect):
+**Pronunciation — Band ___ / N/A**
+- Evidence from audio (chunking, rhythm/stress, intonation, word clarity, accent effect):
 - Descriptor wording that applies:
 - What would raise it:
 
+*If only a transcript is available, mark Pronunciation N/A. Do not infer pronunciation, pace, hesitation or spoken fluency from written text.*
+
 ## 3. Predicted band for this answer
 
-`(FC + LR + GRA + Pron) ÷ 4 = ___` → approximately Band ___
+Use `(FC + LR + GRA + Pron) ÷ 4` only when all four criteria can be assessed from audio. With transcript-only evidence, report supported observations for LR and GRA, mark FC/Pronunciation N/A where they cannot be judged, and do not calculate an overall Speaking band.
 
 ## 4. Top 3 fixes (ranked by band impact)
 
