@@ -64,13 +64,14 @@
 
 ## 2. The 4-paragraph architecture
 
-| Paragraph | Job | Word budget | Time |
-|---|---|---|---|
-| **1. Introduction** | Paraphrase the prompt + state the time period / categories | 25–30 | ~2 min |
-| **2. Overview** | The big picture: overall trend + extremes + start–end. **No figures.** | 25–35 | ~2 min |
-| **3. Body 1** | First major trend/group: data state → comparison → difference | 55–65 | ~6 min |
-| **4. Body 2** | Second trend/group: partial trends → exceptions → approximation | 55–65 | ~6 min |
-| Check | Articles, agreement, punctuation, spelling | — | ~3 min |
+| Paragraph function | What to do |
+|---|---|
+| **Introduction** | Identify the visual, subject, period and units |
+| **Overview** | Summarise the most important overall patterns, comparisons or changes |
+| **Detail paragraphs** | Select and group key features; support comparisons with accurate data |
+| **Check** | Review articles, agreement, punctuation, spelling and data accuracy |
+
+These are functions to cover, not a compulsory paragraph count, word budget or minute-by-minute schedule. Four paragraphs are a useful default, but organise the detail to suit the visual.
 
 Plan before writing: spend a few minutes identifying the 2–3 key features and the overview. A missing or unclear overview is a serious Task Achievement weakness; assess it against the full descriptor rather than applying an automatic band cap.
 
@@ -109,9 +110,11 @@ This is the single most important paragraph. Band 7 requires a **clear** overvie
 - **Overall pattern / tendency:** convergence, divergence, a crossover, a plateau, a striking anomaly
 
 ### What to exclude
-- Exact figures (save them for the body)
-- Every data point
-- Your opinion or explanation of *why*
+- A list of every data point
+- Unsupported opinions or explanations of *why* changes occurred
+- Excessive detail that obscures the main pattern
+
+Exact figures are usually more useful in the detail paragraphs, but the official descriptors do not prohibit a figure in the overview. Prioritise a clear, accurate summary of the key features.
 
 ### Frames (use ONE, and vary across essays)
 - *Overall, it is evident that...*
