@@ -59,7 +59,7 @@ order, current computer check time (2 min; legacy paper transfer was 10 min), ac
 ## Golden rules
 
 1. **Evidence first:** quote the transcript. No quote, no verdict.
-2. **Answers come in order** — use this to stay oriented after a mistake.
+2. **Questions generally follow recording order** — use the sequence to stay oriented, but verify each answer rather than assuming the order rule is exceptionless.
 3. **Predict before you listen:** word type, likely meaning, and any required word limit.
 4. **Listen for paraphrase**, not word-for-word matching.
 5. **Plurals, spelling and numbers are marked.** A singular for a plural answer is wrong.
