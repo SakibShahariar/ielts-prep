@@ -16,7 +16,7 @@ Fill in every section. Keep it student-facing: specific, kind, and actionable.
 - Covered:
 - Missing / partly covered / irrelevant:
 - Format: full connected text? bullets/notes? greeting/sign-off (GT T1)?
-- Caps or penalties triggered: *(overview, prompt part, ≤20 words, off-topic, etc.)*
+- Descriptor-relevant limitations or published special cases: *(e.g. missing overview, incomplete prompt coverage, ≤20 words, off-topic content; do not imply an automatic band cap unless the public descriptors specify one)*
 
 ### 2. Criterion-by-criterion grading
 
