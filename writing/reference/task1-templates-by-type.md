@@ -57,7 +57,7 @@ just two months.
 
 Upon closer inspection, it is apparent that the upward trend continued at a slower pace in the
 final four months. Sales rose from around 250,000 in August to just under 305,000 in December, with
-the smallest monthly increase occurring between November and December.
+the smallest monthly increase occurring between March and April.
 
 *(≈175 words)*
 
