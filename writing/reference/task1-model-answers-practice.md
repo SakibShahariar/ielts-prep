@@ -101,7 +101,7 @@ packaging stage before the finished product is distributed.
 
 *(≈165 words)*
 
-### Why this is Band 8–9
+### What this model demonstrates
 - **TA:** all eight stages covered in chronological order; overview states number of stages plus first and last.
 - **CC:** `At the first stage`, `then`, `subsequently`, `In the following stage`, `Finally` — clear sequencing without mechanical `firstly/secondly`.
 - **LR:** `culminates in`, `fully mechanised`, `fed into`, `produce dough sheets`, `formed into`, `packaging stage`.
