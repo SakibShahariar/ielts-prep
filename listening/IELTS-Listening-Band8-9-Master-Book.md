@@ -25,7 +25,7 @@
 ## Chapter 1 — Format
 
 - **4 parts, 10 questions each = 40 questions.**
-- **Current delivery:** IELTS is moving to computer delivery from mid-2026; the computer test takes approximately 30–34 minutes, including a final 2-minute check.
+- **Current delivery:** IELTS announced a move away from paper-based testing from mid-2026, with exact timing varying by market. The official Listening format describes the test as approximately 30 minutes; follow the timing and checking instructions for your booked test.
 - **Legacy paper-based format:** recordings lasted about 30 minutes, followed by 10 minutes to transfer answers. This is historical guidance for candidates completing an older paper-based sitting.
 - **You hear everything once only.** No pause, no replay.
 - **Questions follow the order of the recording** — answer 1 comes before answer 2, always.
@@ -60,13 +60,13 @@ plural or spelling error is the difference between 8 and 9.
 
 | Mode | During recording | After recording |
 |---|---|---|
-| **Current computer delivery** | Type answers directly into the computer | **2 minutes** to check; then the screen locks |
+| **Computer delivery** | Type answers directly into the computer | Follow the on-screen submission and checking instructions; no paper answer-sheet transfer period |
 | **Legacy paper-based delivery** | Write answers on the question paper | **10 minutes** to transfer to the answer sheet — historical format |
 
 - IELTS announced that paper-based testing would end from mid-2026; exact transition timing varies by market. Check the local test centre for the delivery mode currently offered.
-- For the current computer test, expect the final **2-minute check**.
+- Do not assume a paper-style transfer period in computer delivery; follow the instructions shown during your test.
 - Use that time for spelling, plurals and word limits — not for re-thinking answers.
-- There is **no example answer** at the start of the recording in the current format.
+
 
 ## Chapter 4 — Answer-form rules (memorise)
 
@@ -338,7 +338,7 @@ The recording is designed to mislead. Common signals:
 - Keep your eyes one question ahead of your ears.
 - If you miss one, guess and move on — never chase a lost answer.
 - At the end:
-  - **Computer:** use the 2 minutes to check spelling, plurals and word limits.
+  - **Computer:** use any time provided by the test interface to check spelling, plurals and word limits.
   - **Paper:** use all 10 minutes to transfer carefully, then check spelling and plurals.
 - Never leave a blank.
 
@@ -469,7 +469,7 @@ for each answer. For question 8, write the correct letter, A, B or C.
 
 **During listening:** listen for paraphrase → watch for self-corrections → stay one question ahead → if you miss one, guess and move on.
 
-**After listening:** current computer test — 2-minute check. Legacy paper test — 10-minute transfer. Check spelling, plurals, word limits and numbers; never leave a blank.
+**After listening:** computer delivery — follow the on-screen submission instructions. Legacy paper test — 10-minute transfer (historical). Check spelling, plurals, word limits and numbers; never leave a blank.
 
 **Band target 8–9:** ~35/40 for Band 8; ~39–40/40 for Band 9.
 
