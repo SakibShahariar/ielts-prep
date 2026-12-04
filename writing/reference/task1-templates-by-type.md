@@ -207,7 +207,7 @@ Germany 15%→25% · Italy 10%→5% · Spain 6%→11% · Sweden 2%→5% · Other
 **Overview:** *Overall, it is evident that Germany overtook Belgium and the UK as the largest
 exporter, while several smaller categories increased their shares.*
 **Body 1:** 2015 distribution (Belgium and UK level at 25%; Germany 15%).
-**Body 2:** 2020 changes (Germany rose to 25%; Belgium and UK fell; Spain and Sweden doubled).
+**Body 2:** 2020 changes (Germany rose to 25%; Belgium and UK fell; Spain and Sweden increased, but neither doubled).
 Use `whereas`, `while`, `narrowed`, `overtook`, `remained unchanged`.
 
 ---
@@ -366,4 +366,4 @@ and conference centre was built, and Airport Support Services were relocated eas
 - [ ] Every series/visual covered; crossovers and extremes named
 - [ ] Data supports each comparison
 - [ ] Fixed frames used consistently; no memorised essays
-- [ ] 165–185 words; no bullets; no opinion
+- [ ] At least 150 words; no bullets; no opinion
