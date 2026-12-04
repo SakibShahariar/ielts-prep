@@ -1,6 +1,6 @@
 # IELTS Listening: Question Types (10 practical types)
 
-Questions generally follow the order of the recording, but do not treat this as an absolute guarantee—especially when matching or classification tasks require tracking several speakers or options. Instructions (word limits, letter vs word)
+Questions follow the order of information in the recording. In matching or classification tasks, track the speaker and meaning carefully while keeping the question sequence in view. Instructions (word limits, letter vs word)
 are set **per question set** and can change within a part.
 
 ## 1. Form / note / table / flow-chart completion
