@@ -11,7 +11,7 @@
 - **Part 4** — Class 4 notes: processes & maps, linkers and change vocabulary
 - **Part 5** — Standalone synonym bank by headword
 - **Part 6** — Lecture-backed Task 1 operating system (Lectures 1–3)
-- **Companion** — `reference/task1-model-answers-practice.md`: full Band 8–9 answers for the three original practice graphs
+- **Companion** — `reference/task1-model-answers-practice.md`: illustrative answers for the three original practice graphs
 - **Companion** — `ielts-writing-linkers-and-synonyms.md`: linkers by location + adjective/adverb synonyms
 - **Companion** — `reference/ielts-writing-lecture1-handout.md`: Mentors Lecture 1 handout, extracted and upgraded
 - **Companion** — `reference/ielts-writing-lecture2-handout.md`: Mentors Lecture 2 handout, line graphs/tables/data language
@@ -738,11 +738,11 @@ technology and building and transport.
 - [ ] Key features selected and supported with data (£m for table, % for pie charts)
 - [ ] Comparisons made — biggest source, biggest share, changes over time
 - [ ] Approximations used where figures are read from a chart: `approximately · roughly · about`
-- [ ] Word count 165–185
+- [ ] At least 150 words; enough detail to cover the key features without padding
 - [ ] Grammar: plurals (`pie charts`), articles (`the chief source`), prepositions (`in both years`)
 
 **Note:** as with class 2, the notebook model teaches excellent structure but contains
-grammar errors that would cap Grammar at Band 6–7. The upgraded version above keeps the same
+grammar errors that would weaken grammatical accuracy. The revised version above keeps the same
 ideas and data with Band 8–9 accuracy.
 
 ---
