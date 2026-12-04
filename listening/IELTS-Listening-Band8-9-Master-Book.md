@@ -28,7 +28,7 @@
 - **Current delivery:** IELTS announced a move away from paper-based testing from mid-2026, with exact timing varying by market. The official Listening format describes the test as approximately 30 minutes; follow the timing and checking instructions for your booked test.
 - **Legacy paper-based format:** recordings lasted about 30 minutes, followed by 10 minutes to transfer answers. This is historical guidance for candidates completing an older paper-based sitting.
 - **You hear everything once only.** No pause, no replay.
-- **Questions follow the order of the recording** — answer 1 comes before answer 2, always.
+- **Questions follow the order of information in the recording** — an earlier question is answered before a later one.
 - **Different accents:** British, Australian, New Zealand and North American, among others.
 - **One test for everyone** — Academic and GT candidates sit the same paper with the same scoring.
 
