@@ -39,8 +39,8 @@ to justify every answer with **transcript evidence** and trace every mistake to 
 
 ### B. Section or full-test debrief
 
-1. Raw score /40 → estimated band using `references/format-and-scoring.md` §4
-   (use published average marks in the reference; exact thresholds vary by test version and Band 9 estimates are approximate).
+1. Confirm that the score comes from an actual audio-based test completed under suitable test conditions. Only then convert raw score /40 to an approximate band using `references/format-and-scoring.md` §4 (published average marks; exact thresholds vary by test version and Band 9 estimates are approximate).
+2. If the exercise provides only a transcript, review answer selection and transcript comprehension, but do **not** report a Listening band or treat the result as a listening-test score.
 2. Break errors down by section (1–4) and question type.
 3. Check concentration/losing-place patterns (did one miss cascade into others?).
 4. Set ONE focus for the next test.
@@ -58,7 +58,7 @@ order, computer submission instructions, legacy paper transfer (10 minutes), acc
 
 ## Golden rules
 
-1. **Evidence first:** quote the transcript. No quote, no verdict.
+1. **Evidence first:** quote the transcript when one is available. If no transcript is supplied, distinguish a likely answer from a verified one; do not invent recording evidence.
 2. **Questions follow the order of information in the recording** — use the sequence to stay oriented, while checking each answer against the speaker and meaning.
 3. **Predict before you listen:** word type, likely meaning, and any required word limit.
 4. **Listen for paraphrase**, not word-for-word matching.
