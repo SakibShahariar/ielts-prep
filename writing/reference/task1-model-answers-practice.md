@@ -18,8 +18,9 @@ Asian countries living in cities from 1970 to 2020, with predictions for 2030 an
 The line graph illustrates changes in the proportion of the population living in cities in four
 Asian countries between 1970 and 2020, with projections extending to 2040.
 
-Overall, Malaysia is projected to be the most urbanised country from 1980 onwards, while
-Indonesia has already overtaken the Philippines by 2020 and is forecast to extend its lead.
+Overall, Malaysia became the most urbanised country from 1980 onwards and is projected to
+remain in the lead. Indonesia had already overtaken the Philippines by 2020 and is forecast to
+extend its lead over that country.
 All four nations are predicted to see further growth by 2040.
 
 Looking at the historical figures, Malaysia rose steadily from about 30% in 1970 to roughly 75%
@@ -34,7 +35,7 @@ urbanised, increasing only gradually from 33% to just under 50%.
 
 *(≈185 words)*
 
-### Why this is Band 8–9
+### What this model demonstrates
 - **TA:** all four countries covered, actual and predicted periods separated, key features selected (Malaysia's lead after 1970, Indonesia's overtake by 2020, Philippines' fluctuation, Thailand's lag).
 - **CC:** progression from overview → historical → projected; `whereas`, `by contrast`, `meanwhile`, `the latter` used precisely.
 - **LR:** `urbanised`, `projections`, `fluctuating path`, `peaking`, `levelling off`, `overtaking` — precise and natural.
@@ -69,7 +70,7 @@ Services. The road to the City of Tilden, eight kilometres east, remained in the
 
 *(≈180 words)*
 
-### Why this is Band 8–9
+### What this model demonstrates
 - **TA:** all major changes covered — terminals, runway, transport, support services, farm, factories, road.
 - **CC:** clear grouping — airport itself vs surrounding area; `while`, `beside`, `in their place`, `alongside`.
 - **LR:** `underwent substantial redevelopment`, `relocated`, `demolished`, `converted`, `in the north-east corner`.
