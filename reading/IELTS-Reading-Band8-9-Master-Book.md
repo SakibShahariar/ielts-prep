@@ -35,8 +35,7 @@
 Key facts:
 - Technical vocabulary in Academic texts is glossed if needed.
 - The question types and techniques are essentially the same in both tests.
-- From mid-2026 IELTS is computer-delivered only. In Reading you see a clock and can
-  highlight text. There is **no extra transfer time** in Reading (unlike paper Listening).
+- IELTS announced the end of paper-based testing from mid-2026, with exact transition timing varying by market. Check the local test centre for the delivery mode available when you book. In computer-delivered Reading, you can use the on-screen tools provided. There is **no extra transfer time** in Reading.
 - You can tackle passages and questions in any order.
 
 ## Chapter 2 — Scoring and bands
@@ -99,8 +98,7 @@ T/F/NG vs Y/N/NG are counted separately here):
 
 Flow-chart and diagram tasks depend on how the information is organised. Their answers may follow the passage's sequence, but the visual layout or process order can make the sequence less predictable; use the text evidence and the arrows/labels rather than assuming a fixed rule.
 
-Use this to narrow your search area. If answers follow order, once you find Q2 you know Q3
-is below it — never search backwards.
+Use this to narrow your search area. For question types that follow passage order, later answers will generally appear later in the passage. Treat this as a search aid, not a reason to ignore the wording or evidence.
 
 ---
 
@@ -110,7 +108,7 @@ is below it — never search backwards.
 
 Skimming = reading for the general idea and layout, **not** for detail.
 
-- Spend **2–3 minutes** skimming each passage before answering its questions.
+- A brief initial skim can help you understand the passage structure. Some candidates use around **2–3 minutes** per passage, but this is a practice guideline, not a required allocation; adjust it to your reading speed and question set.
 - Read the title, the first sentence of each paragraph, and the last paragraph.
 - Note the topic of each paragraph in the margin (on computer, note it mentally).
 - Underline keywords as you go.
@@ -408,7 +406,7 @@ For every option, ask: "Which sentence proves or disproves this?" If you cannot 
 | Check answers / word limits | 3–5 min |
 
 Rules:
-- Skim each passage in **2–3 minutes** before its questions.
+- Skim briefly before answering if it helps you map the passage; do not force a fixed 2–3-minute limit if it costs time better spent answering questions.
 - If stuck for more than ~90 seconds, mark and move on. Return later.
 - Do your strongest passage first if that helps your confidence.
 - All answers must be written before the hour ends — there is no transfer time.
