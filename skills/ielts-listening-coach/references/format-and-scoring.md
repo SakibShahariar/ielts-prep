@@ -7,10 +7,10 @@ preparation references. Verified November 2026.
 
 - **One test for all candidates.** Academic and GT candidates take the same Listening test with the same scoring.
 - **4 parts, 10 questions each = 40 questions.**
-- **Current computer delivery:** the test takes approximately 30–34 minutes, including the final 2-minute check.
+- **Current computer delivery:** IELTS describes the Listening test as approximately 30 minutes. Follow the timing and final checking instructions displayed at your test centre; do not assume a universal extra transfer period.
 - **Legacy paper-based delivery:** the recording lasted about 30 minutes, followed by 10 minutes to transfer answers. This is historical guidance for older paper-based sittings.
 - **You hear each recording once only.** No pause, no replay.
-- **Questions follow the order of information** in the recording: answer 1 comes before answer 2.
+- Questions follow the order of information in the recording: the answer to an earlier question appears before the answer to a later question.
 - **Accents:** British, Australian, New Zealand and North American, among others.
 - **Each correct answer = 1 mark.** No negative marking.
 
@@ -35,7 +35,7 @@ completion formats and adding list selection.
 
 ## 3. Transfer / checking time
 
-- **Current computer-based test:** type answers directly into the computer; at the end you get **2 minutes** to check. The screen then locks.
+- **Computer-delivered test:** type answers directly into the computer and follow the on-screen instructions for submitting or checking answers. There is no paper answer-sheet transfer period.
 - **Legacy paper-based test:** candidates wrote answers on the question paper and received **10 minutes** to transfer them to the answer sheet. Treat this as historical guidance, not the default current format.
 - IELTS announced that paper-based testing would end from mid-2026; exact transition timing varies by market. Selected markets may offer "Writing on Paper" for the Writing component only, while Listening and Reading remain computer-delivered.
 
@@ -64,7 +64,7 @@ For Band 8–9 aim for **35+ correct**, with 38–40 the realistic Band 9 zone.
 - **Words in brackets in an answer key are optional.**
 - **No penalty for wrong answers** — always guess rather than leave a blank.
 - Answers can be changed during the test, but not after the transfer/checking time ends.
-- There is no example answer at the start of the recording in the current test format.
+
 
 ## 6. Sources
 
