@@ -378,7 +378,9 @@ The recording is designed to mislead. Common signals:
 5. Replay and dictate the difficult sentences.
 6. Keep a personal list of problem numbers, names and spellings.
 
-## Chapter 28 — Full worked practice set
+## Chapter 28 — Transcript-based answer practice
+
+> **Important:** This exercise supplies a written transcript, not an audio recording. It can be used to practise locating evidence, following corrections and checking answer forms, but it does not test real-time listening, accent recognition or listening-test performance. Do not use its result to estimate a Listening band.
 
 **Instructions:** Complete the notes below. Write **NO MORE THAN TWO WORDS AND/OR A NUMBER**
 for each answer. For question 8, write the correct letter, A, B or C.
@@ -459,7 +461,7 @@ for each answer. For question 8, write the correct letter, A, B or C.
 3. **Instant paraphrase recognition** — build the log from every transcript.
 4. **Master accents** — expose yourself to British, Australian, NZ and North American speech daily.
 5. **Use transfer/check time perfectly** — check every answer for form, not meaning.
-6. **Benchmark:** consistently 38+/40 on timed authentic Cambridge tests before expecting 9.
+6. **Benchmark:** use repeated scores on timed, authentic IELTS practice tests as evidence of progress. A score around 39–40/40 is a rough Band 9 target, not a guarantee; raw-score boundaries can vary by test.
 
 ---
 
