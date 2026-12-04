@@ -121,7 +121,7 @@ This is the single most important paragraph. Band 7 requires a **clear** overvie
 - *The most striking feature is that...*
 
 **Example (your line graph):**
-> *Overall, the price followed a consistently upward path, more than quintupling over the six-year period. The steepest growth occurred between 2006 and 2008, while the final two years saw a much more gradual rise.*
+> *Overall, the price followed a consistently upward path, increasing fivefold over the six-year period. The steepest growth occurred between 2006 and 2008, while the final two years saw a much more gradual rise.*
 
 ⚠️ Do not open every essay with "Overall, it is evident that" — at Band 8, cohesion should feel natural, not formulaic.
 
@@ -226,7 +226,7 @@ Keep linkers **invisible** at Band 8: a few precise ones (`by contrast`, `wherea
 - [ ] **No copied rubric wording**
 - [ ] Every key feature has data support; every comparison is relevant
 - [ ] Overview is present, clear, and contains no specific figures
-- [ ] Word count 165–185
+- [ ] At least 150 words; enough detail to cover the key features without padding
 
 **Complex structures worth using (accurately!):**
 - *Having peaked in 2008, the figure then declined slightly.*
@@ -260,7 +260,7 @@ If any box fails, that criterion is Band 7 or below — fix it before chasing mo
 > In the initial year, the price stood at $10, before edging up to roughly $15 in 2006. This modest early rise was followed by a marked acceleration: by 2007 the figure had reached $25, an increase of about 10 units in a single year.
 
 **Body 2**
-> The upward trend continued thereafter, with the price climbing to $41 in 2008 and then advancing more gradually to $44 in 2009. It peaked at $50 in 2010, having more than quadrupled since the mid-period, and closing the six years at five times its starting value.
+> The upward trend continued thereafter, with the price climbing to $41 in 2008 and then advancing more gradually to $44 in 2009. It peaked at $50 in 2010, having doubled since 2007, and closing the six years at five times its starting value.
 
 ---
 
@@ -914,7 +914,7 @@ stages — mix time linkers (`next`, `then`, `subsequently`) with stage verbs (`
 - [ ] Vocabulary varied from the bank — no repeated `became bigger`
 
 **Both**
-- [ ] 165–185 words · 4 paragraphs · no bullets · impersonal register
+- [ ] At least 150 words · purposeful paragraphing · no bullets · impersonal register
 
 **Note:** the original task images have been supplied, so all figures and features above are
 confirmed. Full Band 8–9 model answers for all three class-4 tasks are in
@@ -986,5 +986,5 @@ Alternative with `there`: *From January to February, there was a slight increase
 3. **Overview:** overall trend/extremes/start-end — **no figures**.
 4. **Body 1:** first group/trend — topic sentence → data → comparison → result.
 5. **Body 2:** second group/trend — same pattern, varied vocabulary.
-6. **Check (3 min):** word count 165–185 · overview present and figure-free · all series covered ·
+6. **Check (3 min):** at least 150 words · overview present and figure-free · all series covered ·
    plurals · articles · prepositions · no bullets · no opinion.
