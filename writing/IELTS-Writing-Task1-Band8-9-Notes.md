@@ -44,7 +44,7 @@
 
 - **Time:** 20 minutes. **Minimum:** 150 words.
 - **Length:** write at least 150 words. There is no required target range above the minimum; use enough detail to cover the key features clearly without padding.
-- **Format:** **4 paragraphs** — Introduction · Overview · Body 1 · Body 2. Paragraphing only becomes a scoring factor at Bands 8–9, so make paragraph boundaries clean and purposeful.
+- **Format:** include an introduction, a clear overview and logically grouped detail. Four paragraphs (introduction, overview and two body paragraphs) are a useful default, not a fixed requirement. Make paragraph boundaries clean and purposeful.
 - **Full connected text only.** No bullets, notes, sub-headings, greeting or sign-off.
 - **Register:** formal / impersonal. **No contractions** (`does not`, not `doesn't`).
 - **Person:** no **first person** (*I, we, my, our*) and no **second person** (*you, your*). Your teacher wrote "no 1st, 2nd, 3rd person" — that is too broad: **impersonal third person is correct and necessary** (*it, the figure, the chart, they* for groups of people).
@@ -614,11 +614,10 @@ Three series: **John F. Kennedy**, **La Guardia**, **Newark** (millions of passe
 - [ ] Trend vocabulary varied — no repeated `remarkably` or `significant`
 - [ ] Plurals, articles and subject–verb agreement correct
 - [ ] Cohesion unobtrusive: `while · On the other hand · Furthermore · Finally · after which`
-- [ ] Word count 165–185
+- [ ] At least 150 words; enough detail to cover the key features without padding
 
 **Note on band level:** the board models teach good structure and useful phrases, but with the
-grammar slips above they would sit around Band 6–7 for Grammar. The upgraded versions show
-what Band 8–9 looks like with the *same* content.
+grammar slips above they would sit around Band 6–7 for Grammar. The revised versions demonstrate how the same content can be expressed more accurately and effectively.
 
 ---
 
@@ -917,7 +916,7 @@ stages — mix time linkers (`next`, `then`, `subsequently`) with stage verbs (`
 - [ ] At least 150 words · purposeful paragraphing · no bullets · impersonal register
 
 **Note:** the original task images have been supplied, so all figures and features above are
-confirmed. Full Band 8–9 model answers for all three class-4 tasks are in
+confirmed. Illustrative model answers for all three class-4 tasks are in
 `reference/task1-model-answers-practice.md`.
 
 ---
@@ -970,8 +969,8 @@ Alternative with `there`: *From January to February, there was a slight increase
 
 ## Body discipline (Lecture 3)
 
-- Split the text into **3–4 paragraphs including the introduction** — the standard 4-paragraph
-  layout (Intro · Overview · Body 1 · Body 2) sits inside this range.
+- Include an introduction, a clear overview and logically grouped detail. A four-paragraph
+  layout (Intro · Overview · Body 1 · Body 2) is a useful default, not a requirement.
 - Divide information into broad groups or trends; **one central topic per body paragraph**.
 - Start each body paragraph with a **topic sentence**; support it with specific data.
 - Detail openers: `Turning to the details...` · `As can be seen from the graph...` ·
