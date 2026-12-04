@@ -104,12 +104,14 @@ On the other hand, some believe that 25 is a more appropriate age for obtaining 
 Supporters argue that people in their mid-twenties may, on average, have greater experience
 and maturity than new drivers. They believe that delaying licensing could reduce some risks
 associated with inexperience, although age alone does not determine whether someone is a safe
-driver. Training, enforcement and individual behaviour also matter. Consequently, governments
-would spend less on healthcare, and young people would be less likely to face a tragedy early
-in life.
+driver. Training, enforcement and individual behaviour also matter. Supporters therefore argue
+that delaying access to a licence could reduce some costs associated with road injuries, although
+the size of any such effect would depend on whether later licensing actually reduces crashes.
 
-In conclusion, while raising the driving age would undoubtedly improve road safety and reduce
-accidents, the freedom to travel at 18 and the opportunities it creates are also important.
+In conclusion, although a higher minimum driving age might reduce some risks associated with
+inexperience, its effect on overall road safety would depend on factors such as training,
+enforcement and transport alternatives. The freedom to travel at 18 and the opportunities it
+creates also deserve consideration.
 Provided that strict testing and training are in place, I believe 18 remains the right age to
 start driving, as it enables young adults to become responsible drivers.
 
