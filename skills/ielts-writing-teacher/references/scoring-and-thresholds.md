@@ -50,33 +50,36 @@ PDFs, and the transcripts of the official examiner videos. Verified November 202
   modals, comparatives, noun phrases), sentence accuracy, error density and effect,
   punctuation.
 
-## 4. Hidden thresholds from the official examiner videos
+## 4. Interpreting the public band descriptors
 
-These are the practical cut-offs examiners use and are the most useful diagnostic tool:
+Use the published descriptors as the basis for assessment. They describe the quality
+of the response; they do **not** create a universal checklist of automatic band
+ceilings for individual features.
 
-- **Academic T1 overview:** clear overview needed for **Band 7+**; "relevant overview
-  attempted" = **Band 6**; no real overview → **max Band 5**. An introduction is not an
-  overview.
-- **GT T1:** appropriate letter format for **Band 6+**; clear purpose = **Band 7+**;
-  all three bullet points covered = **Band 6+**; extend bullet functions (e.g. plural
-  prompts need more than one suggestion).
-- **T2 prompt coverage:** address **all** main parts for **Band 6+**. Miss one part
-  (e.g. discuss effects on children but not families) → **max Band 5**. Clear, developed
-  position = **Band 7+**.
-- **Coherence:** in T1 paragraphing only really matters for **Bands 8–9**; in T2
-  paragraphs are expected at **Band 6+** and used effectively at 7+, with a central topic
-  per paragraph and logical sequencing inside it.
-- **LR:** "minimally adequate" range = **Band 5**; spelling/word-formation errors that
-  cause reader difficulty → **Band 5 cap**; "awareness of style and collocation" with
-  occasional inappropriacies = **Band 7**; flexible precise use = 8–9.
-- **GRA:** range of sentence forms needed for **Band 6+**; complex structures for **7+**;
-  majority error-free with only **non-systematic** errors = **Band 8** (repeated
-  systematic errors, e.g. articles, prevent 8); frequent errors causing difficulty →
-  **Band 5 cap**.
-- **Band 8 vs 7:** for Band 8 errors must be non-systematic and the majority of
-  sentences error-free. That distinction is not required at Band 7.
-- **Band 9/8 profile:** message followed effortlessly/with ease; cohesion rarely
-  attracts attention; errors extremely rare with minimal impact; skilful paragraphing.
+- **Academic Task 1:** Band 7 describes key features that are clearly highlighted,
+  with a clear overview and appropriate categorisation/comparison. Band 6 describes
+  an attempt at a relevant overview. Assess the whole response against all four
+  criteria; do not assign an automatic score solely because one feature is missing.
+- **General Training Task 1:** assess whether the letter fulfils the task, covers and
+  develops the bullet points, establishes its purpose, uses an appropriate format,
+  and maintains a suitable tone. Do not treat any single feature as an automatic
+  band guarantee.
+- **Task 2:** assess how fully the prompt is addressed, whether the position is clear
+  and developed, and whether ideas are relevant, extended and supported. Missing or
+  weak coverage can affect Task Response substantially, but do not apply a fixed
+  score cap unless the official descriptor itself supports it.
+- **Coherence and Cohesion:** assess logical progression, organisation, paragraphing,
+  referencing and cohesive devices together. There is no official mandatory number
+  of paragraphs or connectors.
+- **Lexical Resource:** assess range, precision, appropriacy, collocation, spelling
+  and word formation. A few sophisticated words do not guarantee a high band.
+- **Grammatical Range and Accuracy:** assess range, flexibility, accuracy, punctuation
+  and the frequency and impact of errors. Distinguish occasional slips from persistent
+  patterns; do not convert one recurring error into an automatic numerical cap.
+
+The official descriptors require a response to fit the positive features of a band.
+Use the descriptor wording and evidence from the script rather than claiming access
+to unpublished examiner cut-offs.
 
 ## 5. Penalties, ceilings and special cases
 
