@@ -193,7 +193,7 @@ If the examiner interrupts, stop and listen — it is normal and not a penalty.
 **Preparation (1 minute):** write 3–4 keywords covering **all** bullet points + one example and
 one personal detail. Never write a script.
 
-**Talk structure:** Introduction → cover each bullet in order → conclusion/reflection.
+**Possible talk structure:** brief introduction → address every bullet point in a natural order → add relevant detail or reflection. The bullet points are prompts to cover, not a required sequence or a script.
 
 **Extension methods:**
 - **PREP:** Point → Reason → Example → Point again.
@@ -208,7 +208,7 @@ one personal detail. Never write a script.
 **1-minute notes:** park beside river · 10 min from centre · evenings/weekends · walk 20 min,
 read, phone off · quiet, green, water · reset after work
 
-**Model talk (Band 8–9, annotated)**
+**Illustrative model talk (annotated; not an officially scored response)**
 
 > "Well, the place I'd like to talk about is a small park not far from where I live, right
 > beside the river. **To begin with**, I suppose I go there two or three times a week, usually
@@ -271,9 +271,8 @@ threat; over-personal answers to general questions.
 
 - Small fillers (`Well`, `I mean`, `Let me think`, `That's an interesting one`) are **natural**
   when used to plan **content**.
-- At Band 9, hesitation is used **only** for content — never to search for words or grammar.
-  This single distinction is the clearest 8→9 boundary in Fluency.
-- Occasional self-correction is acceptable; frequent self-correction signals accessing problems.
+- The Band 9 descriptor says any hesitation is used only to prepare the content of the next utterance, rather than to find words or grammar. Band 8 allows occasional language-search hesitation, provided most hesitation is content-related. This is one distinction within Fluency and Coherence, not a standalone score rule.
+- Occasional self-correction is compatible with a strong performance; frequent or disruptive self-correction can interrupt fluency and coherence.
 - A short silent pause is better than a chain of `umm`, `er`, false starts and backtracking.
 
 ## Chapter 12 — Paraphrase: your emergency tool
@@ -307,7 +306,7 @@ damages both LR and Fluency.
 
 ## Chapter 15 — Topic bank preparation
 
-Prepare **25–30 topics**, each with:
+Build a topic bank if it helps (the number is a personal planning choice, not an IELTS requirement). For each topic, collect:
 - 5–8 collocations/expressions
 - one personal story reusable across several Part 2 prompts
 - 2–3 Part 3 opinions with reasons and examples
@@ -372,7 +371,7 @@ Remember: Band 9 is not bigger words. It is effortless, accurate, natural consis
 # APPENDIX 1 — QUICK REFERENCE CARD
 
 **Part 1:** Answer → Reason → Example. 2–4 sentences. Contractions fine.
-**Part 2:** 1 min notes (keywords only) → intro → bullets in order → reflection. Aim 2 min.
+**Part 2:** 1 minute of keyword notes → introduce the topic → cover the cue-card points naturally → develop relevant detail. Aim to speak for up to 2 minutes.
 **Part 3:** Position → Explanation → Example → Contrast → Conclusion. Hedge and nuance.
 
 **Four criteria (25% each):** Fluency & Coherence · Lexical Resource · Grammar · Pronunciation.
