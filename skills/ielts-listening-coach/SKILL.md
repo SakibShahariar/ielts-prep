@@ -72,6 +72,9 @@ order, computer submission instructions, legacy paper transfer (10 minutes), acc
 
 - `references/format-and-scoring.md` — the four parts, timing/transfer, accents, official
   question types, band conversion, answer-form rules, 2026 notes, sources.
+- `../../listening/IELTS-Listening-Audio-Practice-Resources.md` — verified publisher links
+  to audio-backed tasks, transcripts and answer keys; use original players and never
+  treat transcript-only work as Listening-test performance.
 - `references/question-types.md` — all 10 practical question types with tactics and traps.
 - `references/strategies.md` — prediction, keywords/paraphrase, plurals/numbers/spelling,
   section-by-section strategy, distractor signals, error taxonomy, practice method.
