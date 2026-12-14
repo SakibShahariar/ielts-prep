@@ -30,6 +30,8 @@ If you are booking IELTS in Bangladesh, read the [Bangladesh test-day guide](exa
 
 For Writing, the [Writing study guide](writing/README.md) identifies the five core resources and explains when to use the additional lesson notes.
 
+For a repeatable weekly routine, use the [IELTS progress tracker](study/IELTS-Progress-Tracker.md) to record timed practice, recurring errors and next-week priorities. It is a study log, not an official band calculator.
+
 ## OpenCode coaching skills
 
 The `skills/` directory contains repository copies of four coaching skills:
