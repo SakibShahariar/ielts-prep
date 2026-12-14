@@ -1,0 +1,260 @@
+IELTS WRITING MOCK 1 — TEXT-ONLY VERSION FOR CHATGPT
+======================================================
+Mentors' Learning online mock (FireShot screenshots 005-006)
+Task 1 word count on platform: 187 words
+Task 2 word count on platform: 295 words
+
+HOW TO USE THIS FILE IN CHATGPT (no image upload needed)
+---------------------------------------------------------
+Paste everything below the line into ChatGPT. If you want a blind
+re-grade, delete the APPENDIX at the end before pasting.
+
+INSTRUCTION FOR CHATGPT:
+Act as a certified IELTS Writing examiner. Grade both essays below
+using the official IELTS public band descriptors (May 2023).
+Score Task Achievement/Task Response, Coherence and Cohesion,
+Lexical Resource, and Grammatical Range and Accuracy separately,
+with quoted evidence for every band. Apply the official caps/
+penalties (e.g. no clear overview in Academic Task 1 = max Band 5).
+Calculate: Task band = average of the 4 criteria;
+Writing band = (Task 1 band x 1 + Task 2 band x 2) / 3, rounded
+to the nearest whole/half band. State that this is an estimate.
+
+---------------------------------------------------------
+TASK 1 — ACADEMIC PROCESS DIAGRAM
+---------------------------------------------------------
+"The diagram shows a typical process followed in cheese making.
+
+Summarize the information by selecting and reporting the main
+features and make comparisons where relevant."
+
+DIAGRAM CONVERTED TO TEXT — Cheese production process:
+1. Raw milk is collected.
+2a. Regular (most) cheese making: the milk goes through
+   pasteurization, then standardization and filtration, and is
+   then collected in a large vat/tub.
+2b. Traditional cheese making: the milk is gathered directly
+   in the tub, without pasteurization/standardization.
+3. Rennet (enzyme) and fermenting microorganisms are added
+   (inoculation) to the milk in the tub/vat, causing
+   coagulation (curdling), producing curds and whey.
+4. The curds are cut, then stirred and cooked.
+5. Whey is drained off (draining of whey). The curds go to a
+   milling machine; salt is added (salting) as the curds move
+   along a conveyor.
+6. At this stage fresh cheese (e.g. cottage cheese and cream
+   cheese) can be obtained.
+7. Some curds are poured into molds and pressed with machines;
+   additional whey drains away (draining of additional whey).
+8. The pressed molds are stored for a period of ripening,
+   producing ripened cheese.
+
+CANDIDATE'S TASK 1 ANSWER (typed answer from screenshot,
+original spelling/punctuation preserved):
+
+The provided diagram illustratesthe usual process of making
+cheese using various components where two methods are follow
+which are traditional cheese making and regular cheese making.
+
+From closer look it can be said that, even though both cheese
+making style starts differently, after initial state they
+follow they same method. Furthermore, there will be two types
+of cheese which can be created, one is fresh cheese and
+another is ripened cheese.
+
+At first, the raw milk is collected. Then for regular cheese
+making, milk goes through pasteurization. Afterwards,
+standardization and filtartion are done with it, which then
+collected in a huge tub. On the otherhand, for traditional
+cheese making, milk is directly gathered in the tub. then,
+rennent and fermenting microorganisms were added into the tub
+where coagulation is conducted.
+
+Sequen sially, after cutting, stirring and cooking is done on
+this. When it turns into curds it's put into a millimg machine
+where salt is added. From that, fresh cheese can can be
+collected where as some kept inside molds and then pressed
+with machines. After storing those mold some times the cheese
+we find is ripened cheese.
+
+[END OF TASK 1 ANSWER]
+
+---------------------------------------------------------
+TASK 2
+---------------------------------------------------------
+"Many species of animals all around the world are on the verge
+of extinction. Some say that countries and individuals should
+protect these animals from dying out, while others say that we
+should concentrate more on the problems of human beings.
+
+Discuss both viewpoints and give your opinion.
+
+Give reasons for your answer and include any relevant examples
+from your own knowledge or experience.
+
+You should use your own ideas, knowledge and experience and
+support your arguments with examples and relevant evidence."
+
+CANDIDATE'S TASK 2 ANSWER (typed answer from screenshot,
+original spelling preserved; screenshot 006 is zoomed out, so
+a few words are reconstructed from Mentors' word/sentence
+feedback overlays in the same screenshot):
+
+As various species of animals from different parts of the
+world are being extinct, there are indivisuals who says that
+we should prioritise more on the problems of human beings
+while other says those animals should be protected by
+governemnts and indivisuals.
+
+On the one hand, peple argues about the importance of the
+problems humens are facing. To begin with, the climate change
+is a huge problem. It creates diffrent problems like global
+warming, food shortage, etc. Which ultimately results in
+potential dangerous situatiom which is no deniable.
+Furthermore, problems between countries are way more dangerous
+for humans. Because of diffrent resolution and contrasting
+ideas, various nations fall into endless conflict. As a result,
+human beings can face major issues which need to be pointed
+out more precisely.
+
+On the other hand, some people discuss that animal safety
+should be prioritis ed. Firstly, animals are very important
+for our nature. They keep balance in the nature if they are
+extinct different kinds of ecological disaster can happen for
+example in agricultural land frogs are quite important to kill
+dangerous bugs, but after their extinction in some places,
+fermers are forced to use fatal chemicals. Moreover, those
+animal are also important for food chain. Every animal is
+essential for the ecosystem to function properly as they are
+connected in circular way. Hence, if a chain is broken it can
+have a destructrue effect on others.
+
+In conclusion, species of animals are not only imprtant for
+our ecosystem but also essential for us human, the imprtence
+of our wn problems are more conc rete. However, I would
+suggest a balanced approach that will consider both situation.
+Ultimately, the decission depends on a indivitual country or
+person as how they analyze the issue.
+
+[END OF TASK 2 ANSWER]
+
+WORD COUNTS: Task 1 = 189 words in this transcription
+(platform: 187); Task 2 = approx. 290 words in this
+transcription (platform: 295).
+
+=========================================================
+APPENDIX — MENTORS' ONLINE FEEDBACK FROM THE SCREENSHOTS
+(Delete this section if you want ChatGPT to grade blind)
+=========================================================
+
+TASK 1 (platform score: Overall 5.0):
+TA 5.0 | CC 5.0 | LR 6.0 | GRA 5.0 | BAND 5.0 (platform overall)
+(displayed as 5/9, 5/9, 6/9, 5/9 on the platform)
+
+Task 1 feedback from screenshots:
+- Word feedback: illustratesthe -> illustrates the;
+  can can -> can; filtartion -> filtration;
+  millimg -> milling; rennent -> rennet.
+- Sentence feedback: 'two methods are follow' should be 'two
+  methods are followed'; 'From closer look' should be 'Upon
+  closer inspection'; 'there will be two types' should be
+  'two types can be created' (present/consistent tense and
+  subject-verb agreement); 'Sequen sially, after cutting'
+  should be 'Sequentially, after cutting, stirring and cooking
+  are done.'
+- Lexical Resource: expand vocabulary with more precise terms
+  (e.g. instead of 'huge tub', consider 'large vat'); be
+  cautious with spelling errors ('filtartion', 'millimg').
+- Task Achievement: response lacks a clear overview of the
+  entire cheese-making process; include a summary sentence
+  highlighting main stages/outcomes; ensure all steps are
+  clearly described and comparisons between traditional and
+  regular methods are explicitly stated.
+- Coherence & Cohesion: organisation could be improved; each
+  paragraph should focus on a specific part of the process;
+  use cohesive devices more effectively; avoid repetition;
+  ensure logical progression.
+- Grammar: pay attention to subject-verb agreement and tense
+  consistency; ensure sentences are complete and punctuated
+  correctly.
+- Improvement recommendation: basic description but lacks a
+  clear overview and detailed comparisons between the two
+  methods; several grammar and vocabulary inaccuracies; aim
+  for more structured response with clear paragraphing.
+
+Mentors' suggested Task 1 answer (from screenshot, for
+reference only — do not paste if you want a blind grade):
+"The diagram illustrates the typical process of cheese making,
+highlighting two methods: traditional and regular cheese
+making. Initially, raw milk is collected. In regular cheese
+making, the milk undergoes pasteurization, followed by
+standardization and filtration, and is then collected in a
+large vat. In contrast, traditional cheese making involves
+directly gathering the milk in the vat. Subsequently, rennet
+and fermenting microorganisms are added, leading to
+coagulation. The curds are then cut, stirred, and cooked.
+Once they form, they are milled, and salt is added. Fresh
+cheese is obtained at this stage, while some curds are placed
+into molds and pressed. After a period of storage, these
+molds produce ripened cheese."
+
+TASK 2 (platform score: Overall 5.0):
+TA/TR 5.0 | CC 5.0 | LR 5.0 | GRA 5.0 | BAND 5.0
+(displayed as 5/9 for each criterion on the platform)
+
+Task 2 feedback from screenshots:
+- Word feedback (selection): diffrent -> different;
+  indivisuals -> individuals; priorotise/prioritise ->
+  prioritise; governemnts -> governments;
+  humens -> humans; dangeroue/dangerous -> dangerous;
+  situatiom -> situations; deniable -> undeniable;
+  prioritis ed -> prioritised; imprtance/imprtant ->
+  importance/important; conc rete -> concrete;
+  decission -> decision; depends -> depends;
+  indivitual -> individual.
+- Sentence feedback: extensive fragment-by-fragment corrections
+  in the screenshot cover article use, subject-verb agreement
+  ('people argues' -> 'people argue'), spelling, and word
+  choice throughout both body paragraphs and the conclusion.
+- Lexical Resource: several spelling errors affecting clarity
+  ('diffrent', 'indivisuals', 'humens', 'imprtance');
+  use a wider range of vocabulary and avoid repetition.
+- Task Achievement: addresses both viewpoints but lacks a
+  clear opinion in the conclusion (the opinion is a balanced
+  approach / depends on the country or person, not a clear
+  position); additionally provide more specific examples to
+  strengthen arguments.
+- Coherence & Cohesion: organisation is evident but not wholly
+  logical; there is a lack of progression in some parts.
+- Grammar: frequent errors such as article misuse and
+  subject-verb agreement; ensure sentences are complete and
+  punctuated correctly.
+- Improvement recommendation: addresses both viewpoints but
+  lacks a clear opinion in the conclusion; several spelling
+  and grammatical errors affect clarity; vocabulary is limited
+  and repetitive; provide more specific examples and improve
+  sentence structures for a higher band score.
+
+Mentors' suggested Task 2 answer (from screenshot, for
+reference only — do not paste if you want a blind grade):
+"As various species of animals from different parts of the
+world face extinction, there are individuals who argue that
+we should prioritize human issues, while others believe that
+governments and individuals should protect these animals. On
+one hand, people argue about the importance of addressing
+human problems. Climate change, for instance, is a significant
+issue that leads to global warming, food shortage, etc.,
+resulting in potentially dangerous situations. Furthermore,
+conflicts between countries, due to differing resolutions and
+contrasting ideas, can lead to major issues for humans that
+need precise attention. On the other hand, some people believe
+that animal safety should be prioritized. Animals play a
+crucial role in maintaining ecological balance. For example,
+frogs are essential in agricultural lands to control harmful
+insects, and their extinction has forced farmers to use
+harmful chemicals. Moreover, animals are vital for the food
+chain, and any disruption can have destructive effects on the
+ecosystem. In conclusion, human problems are also significant.
+I suggest a balanced approach that considers both situations.
+Ultimately, the decision depends on how each country or
+individual analyzes the issue."

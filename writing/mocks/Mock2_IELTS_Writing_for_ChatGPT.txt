@@ -1,0 +1,262 @@
+IELTS WRITING MOCK 2 — TEXT-ONLY VERSION FOR CHATGPT
+======================================================
+Mentors' Learning online mock (FireShot screenshots 003-004)
+Task 1 word count on platform: 179 words
+Task 2 word count on platform: 293 words
+
+HOW TO USE THIS FILE IN CHATGPT (no image upload needed)
+---------------------------------------------------------
+Paste everything below the line into ChatGPT. If you want a blind
+re-grade, delete the APPENDIX at the end before pasting.
+
+INSTRUCTION FOR CHATGPT:
+Act as a certified IELTS Writing examiner. Grade both essays below
+using the official IELTS public band descriptors (May 2023).
+Score Task Achievement/Task Response, Coherence and Cohesion,
+Lexical Resource, and Grammatical Range and Accuracy separately,
+with quoted evidence for every band. Apply the official caps/
+penalties (e.g. no clear overview in Academic Task 1 = max Band 5).
+Calculate: Task band = average of the 4 criteria;
+Writing band = (Task 1 band x 1 + Task 2 band x 2) / 3, rounded
+to the nearest whole/half band. State that this is an estimate.
+
+---------------------------------------------------------
+TASK 1 — ACADEMIC
+---------------------------------------------------------
+You should spend about 20 minutes on this task. Write at least
+150 words.
+
+"The graph below shows different reasons for males and females
+to use Facebook in July, 2019.
+
+Summarize the information by selecting and reporting the main
+features and make comparisons where relevant."
+
+CHART DATA — "Reasons why men and women use Facebook", July 2019
+Legend in the original chart: black bar = Women, grey bar = Men.
+Percentages are of each gender. The chart has no data labels, so
+values below are read from the axis (approx. where marked ~);
+values confirmed by Mentors' suggested answer in the screenshot
+are given without ~.
+
+Reason                                   Women    Men
+Sharing with many people at once         55%      42%
+Seeing photos/videos                     60%      39%
+Seeing funny/entertaining posts          ~42%     ~32%
+Receiving updates or comments            38%      36%
+Learning about ways to help others       27%      18%
+Getting feedback on content you have     27%      24%
+Keeping up with current news/events      31%      31%
+Getting support from people in your network  ~31%  ~19%
+
+Main features of the data (for reference):
+- Women's highest reason is seeing photos/videos (60%);
+  men's highest is sharing with many people at once (42%).
+- Women are higher than men in every category except
+  "keeping up with current news/events", which is equal (~31% each).
+- The least popular reason for both genders is learning about
+  ways to help others (women 27%, men 18%) — men are lowest
+  on this, women are joint-lowest on this and getting feedback.
+
+CANDIDATE'S TASK 1 ANSWER (typed answer from screenshot,
+original spelling/punctuation preserved):
+
+The provided bar chart illustrates various resoans for men and
+women to use Facebook in a particular month of 2019, which is
+July.
+
+Overall, it is evident that, the main reason for male using
+Facebook is for viewing images or videos. On the other hand,
+females use facebook mostly to share their thoughts with
+severel person at once.
+
+Firstly, for men, 60% of them use Facebook for watching photos
+or videos while female share is only about 38%. For female,
+roughly 43% use it for sharing with many people, where male
+contributes almost 44%. On the other hand, Learning about ways
+to help others is the least popular reason for both male and
+female. Their share are roughly 27% and 18% respectively.
+
+Furthermore, Both men and women shows the same number for
+keeping up with current news/events, with just above 30%.
+Additionally, getting feedback on content is also showed a
+lower share for male and female with both closer to 25%.
+Receiving updates or comments has almost similar value with
+almost 35% and 37% for women and men respectively.
+
+[END OF TASK 1 ANSWER]
+
+---------------------------------------------------------
+TASK 2
+---------------------------------------------------------
+"It is believed that there is a negative impact of tourism on
+tourist spots which is majorly due to the behavior of people
+who visit there.
+
+Why do you think that people behave badly when they visit some
+places?
+What measures can be taken to resolve this issue?
+
+Give reasons for your answer and include any relevant examples
+from your own knowledge or experience.
+
+You should use your own ideas, knowledge and experience and
+support your arguments with examples and relevant evidence."
+
+CANDIDATE'S TASK 2 ANSWER (typed answer from screenshot,
+original spelling/punctuation preserved):
+
+Nowdays, some people believes that tourist spots are being
+negatively impacted by tourism mainly due to the behavior of
+indivisuals who visit there. There are many reasons behind
+their bad behavior which should be resolved with appropriate
+actions.
+
+First and foremost, we have to picaturize the reason behind
+their behavior to solve the problem. One of the reason is lack
+of sivic scense. They sometimes throw their wastes in random
+places without thinking it's bad effect. As a result, the
+environment of those places can be badly affected.
+Furthermore, they sometimes lack respect of local people and
+their secre d culture. In many historical places in Japan,
+many international tourists do disrespectful things toward
+their temples. Consequently, many natives hate foureign
+tourists and argue that they should not be allowd in some
+places.
+
+Hence, governemnts or authorities have to take vital actions
+to delt with this type of issues. Firstly they should spread
+awareness into the tourists. They can arrange workshops or
+distributes pemphlates for visitors explaining rules and
+regulation along what to do and what to not. As a result,
+tourist will have more knowledge about important details and
+will be less likely to create harmful situation. Morever,
+authorities should invaste on taining indivisual who can work
+in this places to maintain peace. Trained indivisuals will be
+able to deal with numerous kind of situation with more
+experience. As a result, problems can be solved quickly
+without gertting intense.
+
+To conclude, bad behavior can be experienced in any places
+but following those solutions they can be reduced remarkably.
+I will suggest authorities to take a close look to the
+problems so they can the root of the problem. But ultimately,
+how the authorities want to tackle this problems depends on
+their own findings.
+
+[END OF TASK 2 ANSWER]
+
+WORD COUNTS: Task 1 = 179 words (exact platform count);
+Task 2 = 295 words in this transcription (platform: 293).
+
+=========================================================
+APPENDIX — MENTORS' ONLINE FEEDBACK FROM THE SCREENSHOTS
+(Delete this section if you want ChatGPT to grade blind)
+=========================================================
+
+TASK 1 (platform score: Overall 5.0):
+TA 5.0 | CC 5.0 | LR 5.0 | GRA 5.0 | BAND 5.0
+(displayed as 5/9 for each criterion on the platform)
+
+Task 1 feedback from screenshots:
+- Word feedback: resoans -> reasons; severel -> several.
+- Sentence feedback: Overview is factually swapped. Correct
+  overview given by platform: main reason for males is sharing
+  with many people at once, while females primarily use it for
+  seeing photos/videos.
+- Lexical Resource: several spelling errors ('resoans',
+  'severel'); try a wider range of vocabulary.
+- Task Achievement: overview inaccurately states main reasons;
+  comparison of percentages for sharing is incorrect. Correct
+  data inaccuracies to improve TA.
+- Coherence & Cohesion: organisation could be improved with
+  logical sequencing; avoid using 'Firstly' when it doesn't
+  logically lead to a 'Secondly'.
+- Grammar: incorrect subject-verb agreement and inconsistent
+  articles, e.g. 'female share is only about 38%' should be
+  'the female share is only about 38%'.
+- Improvement recommendation: several inaccuracies in data
+  interpretation affect TA; ideas lack logical progression;
+  multiple spelling/grammar errors.
+
+Mentors' suggested Task 1 answer (from screenshot, for
+reference only — do not paste if you want a blind grade):
+"The provided bar chart illustrates various reasons for men
+and women to use Facebook in July 2019. Overall, the primary
+reason for males using Facebook is sharing with many people
+at once, while females primarily use it for seeing photos or
+videos. For men, 42% use Facebook for sharing with many
+people, whereas 55% of women use it for the same purpose.
+Conversely, 60% of women use Facebook to see photos or
+videos, compared to 39% of men. Both genders show equal
+interest in keeping up with current news/events, with 31%
+each. Learning about ways to help others is the least popular
+reason for both genders, with 27% of women and 18% of men.
+Additionally, getting feedback on content shows a lower share
+for both genders, with women at 27% and men at 24%. Receiving
+updates or comments has similar values, with 38% for women
+and 36% for men."
+
+TASK 2 (platform score: Overall 5.5):
+TA/TR 6.0 | CC 6.0 | LR 5.0 | GRA 5.0 | BAND 5.5
+(displayed as 6/9, 6/9, 5/9, 5/9 on the platform)
+
+Task 2 feedback from screenshots:
+- Word feedback: Nowdays -> Nowadays; believes -> believe;
+  indivisuals -> individuals; picaturize -> picturize;
+  sivic scense -> civic sense; secre d -> sacred;
+  foureign -> foreign; allowd -> allowed;
+  governemnts -> governments; delt -> dealt;
+  pemphlates -> pamphlets; invaste -> invest;
+  taining -> training; gertting -> getting.
+- Sentence feedback examples: 'some people believes' should
+  be 'some people believe'; 'One of the reason' should be
+  'One of the reasons'; 'spread awareness into the tourists'
+  should be 'spread awareness among the tourists';
+  'investe/invaste on taining indivisual who can work in this
+  places' should be 'invest in training individuals who can
+  work in these places'.
+- Lexical Resource: vocabulary generally adequate, but several
+  spelling errors; use a wider range of vocabulary.
+- Task Achievement: addresses main parts of prompt but ideas
+  could be more fully developed; provide more specific
+  examples/evidence; conclusion should summarize main points.
+- Coherence & Cohesion: generally organized, but logical
+  progression and transitions between ideas need smoothing;
+  avoid abrupt shifts in topics; each paragraph needs a clear
+  central idea.
+- Grammar: subject-verb agreement and incorrect verb forms,
+  e.g. 'some people believes'; pay attention to sentence
+  structure and punctuation.
+- Improvement recommendation: essay addresses main parts but
+  lacks depth in idea development/support; several grammar
+  and vocabulary errors affect clarity; transitions could be
+  smoother.
+
+Mentors' suggested Task 2 answer (from screenshot, for
+reference only — do not paste if you want a blind grade):
+"Nowadays, it is believed that tourist spots are negatively
+impacted by tourism, primarily due to the behavior of
+individuals who visit them. There are several reasons behind
+this behavior, which can be addressed with appropriate
+measures. Firstly, a lack of civic sense is a significant
+reason for such behavior. Tourists often dispose of waste
+indiscriminately, affecting the environment adversely.
+Additionally, some tourists show a lack of respect for local
+people and their sacred cultures. For instance, in many
+historical places in Japan, international tourists sometimes
+act disrespectfully towards temples, leading to resentment
+among locals. To address these issues, governments and
+authorities must take decisive actions. They should raise
+awareness among tourists by organizing workshops or
+distributing pamphlets that explain the rules and regulations.
+This will equip tourists with the necessary knowledge to
+avoid creating harmful situations. Moreover, authorities
+should invest in training individuals who can work in these
+areas to maintain peace. Trained personnel will be better
+equipped to handle various situations effectively, ensuring
+that problems are resolved swiftly. In conclusion, while bad
+behavior can occur in any place, implementing these solutions
+can significantly reduce such incidents. Authorities should
+closely examine the issues to identify the root causes and
+decide on the best approach to tackle them."

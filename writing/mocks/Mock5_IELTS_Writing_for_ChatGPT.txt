@@ -1,0 +1,175 @@
+IELTS WRITING MOCK 5 — TEXT-ONLY VERSION FOR CHATGPT
+======================================================
+Mentors' IELTS Model Test Answer Sheet, Pages 3-7
+
+HOW TO USE THIS FILE IN CHATGPT (no image upload needed)
+---------------------------------------------------------
+Paste everything below the line into ChatGPT. If you want a blind
+re-grade, delete the APPENDIX at the end before pasting.
+
+INSTRUCTION FOR CHATGPT:
+Act as a certified IELTS Writing examiner. Grade both essays below
+using the official IELTS public band descriptors (May 2023).
+Score Task Achievement/Task Response, Coherence and Cohesion,
+Lexical Resource, and Grammatical Range and Accuracy separately,
+with quoted evidence for every band. Apply the official caps/
+penalties (e.g. no clear overview in Academic Task 1 = max Band 5).
+Calculate: Task band = average of the 4 criteria;
+Writing band = (Task 1 band x 1 + Task 2 band x 2) / 3, rounded
+to the nearest whole/half band. State that this is an estimate.
+Do NOT invent data for the Task 1 chart — see note below.
+
+IMPORTANT NOTE ON TASK 1 DATA:
+The original printed question paper/line graph was not included in
+the photos. Only the figures the candidate quoted are given in the
+reconstructed prompt below. Do not hallucinate other values.
+
+---------------------------------------------------------
+TASK 1 — ACADEMIC (reconstructed from candidate's introduction)
+---------------------------------------------------------
+"The line graph illustrates the number of riders using four
+separate transports which are subway, train, bus and bike share
+for 50 years, from 1980 to 2030. The number of commuters are
+shown in millions."
+
+Candidate-quoted data (millions of commuters):
+- Subway: 1980 = 2.5; unchanged until 1990; steady growth for
+  20 years to 3.5 in 2010; unchanged until 2020; dramatic rise
+  to 4.5 by 2030
+- Bus: 1980 = a little over 1.5 (2nd highest at that time);
+  gradually declined; about 1.2 in 2020; approximately 0.8
+  projected for 2030
+- Tram/train [candidate says "train" in the introduction and
+  "tram" in the body — treated here as the same chart line]:
+  started just below 0.5; later almost 1.2 (year not stated by
+  candidate); expected to reach 2.0 in 2030
+- Bike sharing: only started in 2000 at about 0.3; steady growth
+  to 0.5 in 2020; candidate states the trend will continue in
+  the future (no 2030 figure stated)
+
+CANDIDATE'S TASK 1 ANSWER (transcribed, original spelling/
+punctuation preserved where legible; red examiner corrections
+excluded from this text):
+
+The line graph illustrates the number of riders using four
+separate transports which are subway, train, bus and bike
+share for 50 years, from 1980 to 2030. The number of commuters
+are shown in millions.
+
+Overall, it is quite evident that subway is the most popular
+while bike sharing is the least. Furthermore, almost all the
+transports experienced an overall growth but in contrast, the
+passengers of buses have decreased.
+
+To begin with, in 1980, subway had the highest commuters
+number with 2.5 millions. It remained same untill 1990.
+Afterwards, it achived a steady growth for 20 years, with in
+2010, accounted with 3.5 millions. It again remained same
+until 2020, after which it gets a dramatic rise and had the
+final commuter number of 4.5 millions by 2030. On the other
+hand, bus started with the 2nd highest number in 1980, which
+was little over 1.5 millions. But gradually declined over the
+last 10 years, with 2020 counted for only about 1.2 million.
+The final 10 year estimated for even more decline, about
+approximately 0.8 million in 2030.
+
+Similar to subway, tram experienced an upward growth without
+any plateau. It started with just below 0.5 half a million and
+accounted with almost 1.2 millions. It is expected to grow
+similarly in the future with 2 millions in 2030. Lastly, bike
+sharing only started in 2000 and with about 0.3 millions
+passengers. It showed a steady growth untill 2020 count for
+0.5 million and will continue this trend in future.
+
+[END OF TASK 1 ANSWER]
+
+---------------------------------------------------------
+TASK 2 (reconstructed prompt)
+---------------------------------------------------------
+Reconstructed from the candidate's introduction and essay structure.
+The exact printed wording and question type were not in the photos:
+
+"In various countries, uniforms are mandatory for school
+children. Even though many people argue against this law, there
+are many advantages that [follow from it]." Discuss both views
+and give your own opinion.
+[Confirm against the original question paper if available.]
+
+CANDIDATE'S TASK 2 ANSWER (transcribed, original spelling/
+punctuation preserved where legible; red examiner corrections
+excluded from this text):
+
+In various countries, uniforms are mandatory for school
+children. Even though many people argue against this law,
+there are many advantages that
+
+On the one hand, different individuals say that students
+should wear whatever they want. Firstly, it reduces extra
+cost for new students. As children change schools or get
+admitted to a school for the first time, they need to buy a
+new clothes which cost quite a lot. Hence, if students don't
+need to wear uniform, they can save that money and use it for
+better purpose. Furthermore, if there are no mandatory
+uniforms, many usefull materials can be saved from getting
+wasted. As people don't wear school uniforms in regular times,
+if they change their school they need to abandon their previous
+school uniform. for example, because of my father's job I
+needed to change my schools a lot and as a consequence, there
+are several cloths that are being wasted.
+
+On the other hand, wearing mandatory uniforms has numerous
+benifits. Uniforms is are a symbol of unity. It makes when
+every children wears the same colored uniform it makes them
+feel connected. It is clinically proven that, when students
+wear uniforms they perform better than their counterpart part.
+Moreover, uniforms bring discipline. When students wear casual
+clothing, it makes them feel harder to get focused and it
+happens because of similarity. When students wear similar
+clothes similar to their home they can't get to the serious
+mentality to adopt studying environment. In contrast, when
+students wear that separate uniform, they can easily shift
+their mind to be more focused.
+
+In conclusion, though mandatory uniforms has some
+disadvantages, it not only improves the school environment
+but also helps students to be more focused, which outweigh
+those disadvantages. But, ultimately if the response can be
+different for other people because of their different
+experience.
+
+[END OF TASK 2 ANSWER]
+
+WORD COUNTS (from this transcription, approximate):
+- Task 1: 250 words (minimum 150)
+- Task 2: 310 words (minimum 250)
+
+=========================================================
+APPENDIX — MENTOR'S EXAMINER FEEDBACK FROM THE PHOTOS
+(Delete this section if you want ChatGPT to grade blind)
+=========================================================
+
+TASK 1 SCORES (Mentors' as written on Page-4):
+TA 6.0 | CC 6.0 | LR 5.0 | GRA 6.0 | BAND 6.0
+
+Task 1 examiner comments:
+- Incorrect phrases, words, tense.
+- Make different types of sentences.
+- Improve linkers uses.
+- Revise grammar & punctuation.
+- [Alignment note on Page-3: "Fix alignment" — paragraph
+  indentation/alignment]
+- [Body notes include: "what trend?" on the final bike-sharing
+  sentence; "irrelevant word" and similar corrections in red.]
+
+TASK 2 SCORES (Mentors' as written on Page-7):
+TR 6.0 | CC 5.0 | LR 5.0 | GRA 5.0 | BAND 5.5
+
+Task 2 examiner comments:
+- Thesis statement and opinion absent [in the introduction].
+- Do not write contraction [red note on "don't / can't"].
+- Incoherent clauses.
+- Wrong vocabs.
+- Fix spelling.
+- Review essay writing format.
+- Provide better & rational arguments with relevant examples.
+- [Final sentence marked as a new, irrelevant/incoherent idea.]

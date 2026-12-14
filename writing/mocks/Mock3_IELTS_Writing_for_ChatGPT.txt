@@ -1,0 +1,173 @@
+IELTS WRITING MOCK 3 — TEXT-ONLY VERSION FOR CHATGPT
+======================================================
+Mentors' IELTS Model Test Answer Sheet, Pages 3-8
+
+HOW TO USE THIS FILE IN CHATGPT (no image upload needed)
+---------------------------------------------------------
+Paste everything below the line into ChatGPT. If you want a blind
+re-grade, delete the APPENDIX at the end before pasting.
+
+INSTRUCTION FOR CHATGPT:
+Act as a certified IELTS Writing examiner. Grade both essays below
+using the official IELTS public band descriptors (May 2023).
+Score Task Achievement/Task Response, Coherence and Cohesion,
+Lexical Resource, and Grammatical Range and Accuracy separately,
+with quoted evidence for every band. Apply the official caps/
+penalties (e.g. no clear overview in Academic Task 1 = max Band 5).
+Calculate: Task band = average of the 4 criteria;
+Writing band = (Task 1 band x 1 + Task 2 band x 2) / 3, rounded
+to the nearest whole/half band. State that this is an estimate.
+Do NOT invent data for the Task 1 table — see note below.
+
+IMPORTANT NOTE ON TASK 1 DATA:
+The original printed question paper/table was not included in the
+photos. The table itself therefore cannot be reproduced here.
+Only the figures the candidate quoted in his/her answer are given
+in the reconstructed prompt below. Do not hallucinate other values.
+
+---------------------------------------------------------
+TASK 1 — ACADEMIC (reconstructed from candidate's introduction)
+---------------------------------------------------------
+"The provided table illustrates the percentage of occupied rooms
+in six different hotels between May to September 2020, in addition
+to the star rating of each hotel."
+
+Hotels named in the answer: Winterfell, Casterly Rock,
+Dragonstone, Castle Black, Harrenhal, and The Eyrie.
+Star ratings as stated by the candidate:
+- Winterfell: 5 stars
+- Casterly Rock: 4 stars
+- Dragonstone: 3 stars
+- Castle Black: 3 stars
+- Harrenhal: 3 stars
+- The Eyrie: 2 stars
+
+Occupancy figures as stated by the candidate:
+- Winterfell: 390 out of 400, i.e. 97.5% on average
+- Casterly Rock: 277 out of 400, nearly 70% on average
+- Castle Black: over 90% on average
+- Harrenhal: 85% on average, approximately
+- Dragonstone: almost 70% [candidate's exact monthly figures not quoted; candidate mentions "great results in 2005 and 2010" — reproduced verbatim below]
+- The Eyrie: 78% on average
+
+CANDIDATE'S TASK 1 ANSWER (transcribed verbatim, original
+spelling/punctuation preserved):
+
+The provided table illustrates the pencentage of occupied rooms
+in six diffrent hotels between May to september to 2020, in
+addition to the star rating of each hotel.
+
+Overall. its evident that Winterfell is the highest rated hotel
+with the most room papencentage, while The Eyrie achieved the
+lowest rating and Dragonstone was counted for the least
+occupency rate.
+
+First and foremost, Winterfall has shown a significant score
+with their five star rating. Casterly Rock comes second with
+four stars. Dragonstone, Castle Black and Harrenhal came to
+the next with all accumulating at the same rating, 3 stars.
+At last, finally, The Eyrie comes last with only two stars.
+
+Consequently, Winterfall had the highest occupency with 390
+out of 400. In contrast, 97.5 on average. Despite having a
+great rating, Casterly Rock only had 277 out of 400 nearly
+70% occupancy on average. Castle Black had a great occupancy
+rate with over 90% on average. Then, Harrenhal gathered 85%
+occupancy on average, approximately. On average Dragonstone
+had almost 70% on, despite having great results in 2005 and
+2010. The Eyrie showed a good consistency with 78% on average.
+Although most of the hotels showed consistent results,
+Dragonstone and Casterly Rock showed contrast.
+
+[END OF TASK 1 ANSWER]
+
+---------------------------------------------------------
+TASK 2 — ACADEMIC / GENERAL TRAINING (reconstructed prompt)
+---------------------------------------------------------
+Reconstructed from the candidate's introduction. The exact printed
+wording was not in the photos:
+
+"Nowadays, shopping is not only for buying what individuals
+need, but also a form of entertainment. There are various reasons
+behind this development, which has both positive and negative
+sides. Discuss both views and give your own opinion." 
+[Last sentence is the standard IELTS form of this prompt —
+confirm against the original question paper if available.]
+
+CANDIDATE'S TASK 2 ANSWER (transcribed verbatim, original
+spelling/punctuation preserved):
+
+Nowadays, shopping is not only for buying what they need, but
+also a form of entertainment. There are various reasons behind
+this development, which has both positive and negative side.
+
+On the one hand, many people believe that its a positive thing.
+Finstly, it makes people buy more which helps businesses. As
+people buy more things, businesses get to have more sells which
+helps them a lot. As a result, they can invest more money on
+improving things. Moreever, this development can help the
+economy. As more persons start buying things, currency becomes
+more flexible as it keeps changing hands instead of being stored
+in banks, which consequently help economy to flourish.
+
+On the other hand, a large number of countless people talked
+against it. To begin with, it makes people waste their money
+without any valid need. People buy unnecessary things for
+momentarily pleasure, which they do not even use much. As a
+result, when in need they cannot accumulate enough money which
+can lead to dangerous situations. In addition, this trend leads
+low income earners to buy more which is not suitable for them.
+Many people just buy some luxurious items to match with their
+rich friends or neighbors. To give an example, one despite
+having low monthly income, they spent more money on decorating
+house while cutting corners in food budget. To conclude, though
+it has some advantages, it has negative impact on high class
+people as well on lower incoming people, which cannot be denied.
+But, ultimately, how a person wants to deal with about this
+problem is closely depend on their own preference and
+experience.
+
+[END OF TASK 2 ANSWER]
+
+WORD COUNTS (from this transcription, approximate):
+- Task 1: 202 words (minimum 150)
+- Task 2: 270 words (minimum 250)
+
+=========================================================
+APPENDIX — MENTOR'S EXAMINER FEEDBACK FROM THE PHOTOS
+(Delete this section if you want ChatGPT to grade blind)
+=========================================================
+
+TASK 1 SCORES (Mentors' as written on Page-4):
+TA 6.0 | CC 5.0 | LR 4.0 | GRA 5.0 | BAND 5.0
+
+Task 1 examiner comments:
+- Improve spellings.
+- Provide proper information according to the topic.
+- Work on proper sentence formation.
+- Focus on tenses, verbs, prepositions.
+- Improve vocabulary.
+- Use linkers properly.
+- Avoid repetition. Give proper data.
+
+TASK 2 SCORES (Mentors' as written on Page-7):
+TR 6.0 | CC 5.0 | LR 4.0 | GRA 5.0 | BAND 5.0
+
+Task 2 examiner comments:
+- Give a clear thesis statement.
+- Try to add examples.
+- Mention in specific / be specific.
+- Positive or negative side — ? great [unclear handwriting]
+- Give proper summary.
+- Provide proper paragraphing according to the topic.
+- Try to give one reason with explanation in a body paragraph.
+- Work on spellings.
+- Work on the plural forms.
+- Work on the word choice.
+- Work on better sentence structures.
+- Work on prepositions.
+- Do not use contractions (it's -> it is).
+- Do not start sentences with conjunctions (but, and, so, because).
+- Practice writing more.
+
+OVERALL WRITING BAND SCORE (Page-8): 5.0

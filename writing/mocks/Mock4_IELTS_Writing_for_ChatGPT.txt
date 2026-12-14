@@ -1,0 +1,183 @@
+IELTS WRITING MOCK 4 — TEXT-ONLY VERSION FOR CHATGPT
+======================================================
+Mentors' IELTS Model Test Answer Sheet, Pages 3-7
+
+HOW TO USE THIS FILE IN CHATGPT (no image upload needed)
+---------------------------------------------------------
+Paste everything below the line into ChatGPT. If you want a blind
+re-grade, delete the APPENDIX at the end before pasting.
+
+INSTRUCTION FOR CHATGPT:
+Act as a certified IELTS Writing examiner. Grade both essays below
+using the official IELTS public band descriptors (May 2023).
+Score Task Achievement/Task Response, Coherence and Cohesion,
+Lexical Resource, and Grammatical Range and Accuracy separately,
+with quoted evidence for every band. Apply the official caps/
+penalties (e.g. no clear overview in Academic Task 1 = max Band 5).
+Calculate: Task band = average of the 4 criteria;
+Writing band = (Task 1 band x 1 + Task 2 band x 2) / 3, rounded
+to the nearest whole/half band. State that this is an estimate.
+Do NOT invent data for the Task 1 chart — see note below.
+
+IMPORTANT NOTE ON TASK 1 DATA:
+The original printed question paper/bar chart was not included in
+the photos. Only the figures the candidate quoted are given in the
+reconstructed prompt below. Do not hallucinate other values.
+Some figures are ambiguous in the handwriting and are flagged.
+
+---------------------------------------------------------
+TASK 1 — ACADEMIC (reconstructed from candidate's introduction)
+---------------------------------------------------------
+"The bar chart illustrates the number of males and females in
+Britain in further education in three time periods from 1970/71
+to 1990/91 and if they were studying in full-time or part-time."
+
+Candidate-quoted data (men and women, full-time vs part-time
+further education):
+
+MEN
+- 1970/71: part-time 1,000; full-time a little over 100
+- 1980/81: part-time almost 870; full-time just below 200
+- 1990/91: part-time approximately 900; full-time almost 300
+
+WOMEN
+- 1970/71: part-time just below 800; full-time approximately 50
+- 1980/81: full-time a little above 200; part-time 800
+  [order inferred from candidate's "respectively" wording]
+- 1990/91: part-time nearly eleven thousand [candidate's wording,
+  verbatim — possibly meant 1,100]; full-time almost 300
+
+CANDIDATE'S TASK 1 ANSWER (transcribed, original spelling/
+punctuation preserved where legible; red examiner corrections
+excluded from this text):
+
+The ban chart illustrates the number of males and females in
+Britain in further education in three time periods from 1970/71
+to 1990/91 and if they were studying in full-time or part-time.
+
+In conclusion, for both man and women, in all those time
+periods, they prioritised part-time education over full-time
+education. Morever, total number of women in further education
+have increaned over the years whereas for men it remained
+almost same.
+
+First and foremost, from 1970/71 counted for students the most
+part-time education for men with one thousand, while full-time
+education had only little over one hundred. On the following
+period, the number of men taken part-time education became
+almost 870, in contrast, full-time number increased to just
+below 200 hundred. On the last period, 1990/91, part-time
+education acount slightly increased to approximately nine
+hundred, full-time education also saw a rise and calculated
+for almost 300 hundred.
+
+In contrast to men, women education experienced a steady
+growth. In 1970/71, it started with just below eight hundreds
+for part-time and approximately 50 for full time education.
+Later, in 1980/81, both showed rise. Full-time and part-time
+education counted for little above two hundreds and eight
+hundreds respectively. In the final time period, part-time
+education saw a substantial growth which gave the final
+number of nearly eleven thousands. However, full-time
+education only saw a small bump and counted for almost three
+hundreds.
+
+[END OF TASK 1 ANSWER]
+
+---------------------------------------------------------
+TASK 2 (reconstructed prompt)
+---------------------------------------------------------
+Reconstructed from the candidate's introduction and essay structure.
+The exact printed wording and question type were not in the photos:
+
+"Nowadays many people believe that children who are brought up
+in families which are not wealthy enough are better equipped
+to cope with the problems of adult life than children who have
+wealthy parents. Discuss both views and give your own opinion."
+[Confirm against the original question paper if available —
+the examiner's comment that the first body paragraph does not
+explain what was asked suggests the exact prompt wording matters.]
+
+CANDIDATE'S TASK 2 ANSWER (transcribed, original spelling/
+punctuation preserved where legible; red examiner corrections
+excluded from this text):
+
+Nowadays many people believe that children who are brought up
+in families which are not wealthy enough are better equipped
+to cope with the problems of adult life than children with
+wealthy parents. This is a quite a deep issue which should be
+evaluated wisely.
+
+On on the one hand, many people think there are other important
+factors that shape how a children cope up with adult life.
+Firstly, education is the main fonee that helps children to
+deal with adult problem. As children with families that have
+better financial capabilities had better education for those
+difficult times. As a result, they would have proper academic
+knowledge to delt with those issues. Moreover, children with
+wealthy parents have better financial support for adult life.
+As money is a huge stability support in ground up time, it
+helps them economically. Hence, they can solve many unavoidable
+circumstance.
+
+On the other hand, some people firmly believe that children
+with less financial support are better prepared for adult life.
+To start with, they already faced numerous problems before
+reaching adulthood. As people with less family backing have
+to solve their problems by themselves, they are more
+experienced to deal with big issues. To give an example, in
+job sector children who have already engaged in small jobs to
+solve issues are well prep tend to do well in professional
+jobs. Additionally, children with low income family can spend
+life smoothly even if their income is len. In contrast, when
+a child who experiences a luxunious life don't survive properly
+if faces financial problem which can led them to bigger issues.
+
+To conclude, though childrens with wealthy family has some of
+those advantages, children with low income family not only
+has more experience but also can stay strong in difficult
+times. But ultimately, how a child will face life in future
+can depend on those factors. but ultimately how individual
+family raise their children has more impact.
+
+[END OF TASK 2 ANSWER]
+
+WORD COUNTS (from this transcription, approximate):
+- Task 1: 229 words (minimum 150)
+- Task 2: 324 words (minimum 250)
+
+=========================================================
+APPENDIX — MENTOR'S EXAMINER FEEDBACK FROM THE PHOTOS
+(Delete this section if you want ChatGPT to grade blind)
+=========================================================
+
+TASK 1 SCORES (Mentors' as written on Page-4):
+TA 5.0 | CC 5.0 | LR 5.0 | GRA 5.0 | BAND 5.0
+
+Task 1 examiner comments:
+- Is it the conclusion part? [overview placed second]
+- Fix paragraphing alignment.
+- Disorganised sentences.
+- Wrong transitional words.
+- Improve vocab. Spelling mistake.
+- Comparison of data could be better organised and explained.
+
+TASK 2 SCORES (Mentors' as written on Page-7):
+TR 4.0 | CC 4.0 | LR 5.0 | GRA 5.0 | BAND 4.5
+
+Task 2 examiner comments:
+- Review 'than' & 'then'.
+- First body paragraph does not explain what was asked in the
+  question. The ideas do not have proper logical ground as well.
+- Inappropriate vocab.
+- Poor grammar.
+- Spelling errors.
+- Punctuation mistake.
+- Arguments are incoherent and irrelevant.
+- No clear statement addressing the question was found.
+- Strictly follow essay writing structure (how intro, body &
+  conclusion should be written).
+- [On introduction] "irrelevant statement" referring to
+  "This is a quite a deep issue which should be evaluated wisely."
+- [On final sentence] "wrong word / incoherent" referring to
+  "has more impact" (examiner's correction: "is more impactful")
