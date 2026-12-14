@@ -53,7 +53,7 @@ Choose the most significant features. Do not list exact figures here. The overvi
 ### Task 1 rules to remember
 
 - The overview is essential and should be near the beginning.
-- Put exact data in the body, not the overview.
+- Usually reserve detailed figures for the body paragraphs. A small figure in the overview is acceptable when it helps summarise the main feature.
 - Select and compare key features; do not describe every number.
 - Report what the visual shows. Do not give opinions or explanations from outside the visual.
 - Write at least **150 words**. There is no required target range above the minimum; prioritise selecting and clearly reporting the key features.
@@ -90,7 +90,7 @@ First, identify the **instruction words** in the prompt. Similar topics can requ
 | Question type / wording | Introduction / thesis | Body 1 | Body 2 | Conclusion |
 |---|---|---|---|---|
 | **Agree / disagree** — *To what extent do you agree or disagree?* | State your degree of agreement clearly. | First reason supporting your position, developed with explanation and an example. | Second reason supporting your position; alternatively, address a counterargument and explain why it does not change your view. | Restate your degree of agreement consistently. |
-| **Discuss both views and give your opinion** | Paraphrase the two views neutrally. The lesson framework in your notes places your opinion in the conclusion, not the introduction. | Explain the first view fairly. | Explain the second view fairly. | Give your own opinion clearly after considering both views. |
+| **Discuss both views and give your opinion** | Paraphrase both views and state your own position clearly. Keep that position consistent throughout the essay. | Explain the first view fairly and develop it with relevant reasoning. | Explain the second view fairly; make clear how it relates to your position. | Summarise the contrast and reinforce the same opinion. |
 | **Advantages and disadvantages** — *What are the advantages and disadvantages?* | Introduce the topic without inventing an outweigh judgement. | Advantages, with explanation and example(s). | Disadvantages, with explanation and example(s). | Summarise both sides. Do not claim one side outweighs the other unless the prompt asks you to judge this. |
 | **Outweigh** — *Do the advantages outweigh the disadvantages?* | Give an explicit verdict: advantages outweigh disadvantages, or vice versa. | Develop one side, usually the side you judge less significant, or the first side in a clear comparison. | Develop the more significant side and explain why it carries greater weight. | Repeat the verdict and make the comparison explicit. |
 | **Positive / negative development** — *Is this a positive or negative development?* | Clearly judge the development as positive, negative, or mixed if that is genuinely your position. | Develop the strongest reason for your judgement. | Develop another reason, or acknowledge a counterpoint and explain why it does not overturn your judgement. | State the overall judgement consistently. |
@@ -102,7 +102,7 @@ First, identify the **instruction words** in the prompt. Similar topics can requ
 **Important distinctions**
 
 - *Advantages and disadvantages* is not automatically an *outweigh* essay. Only make a comparative judgement when the prompt asks whether one side outweighs the other.
-- *Discuss both views* requires both views. If it also says *give your opinion*, make your own position unmistakable; the notes' preferred structure places it in the conclusion.
+- *Discuss both views and give your opinion* requires both views and your own clear position. A strong default is to state your position in the introduction, maintain it while discussing both views fairly, and reinforce it in the conclusion. The exact balance depends on the question and your argument.
 - *Problem and solution*, *cause and effect*, and *cause and solution* are different tasks. Do not write a generic “two sides” essay for all three.
 - For a double question, answer **both** questions explicitly and give them balanced development.
 - Question labels can vary between teaching materials. Follow the actual instruction words in the exam prompt, not just a memorised category name.
@@ -120,7 +120,7 @@ Not every paragraph needs exactly four sentences. Add detail where it helps and 
 
 ### Task 2 rules to remember
 
-- Write at least **250 words**; aim for approximately **270–290**.
+- Write at least **250 words**. There is no official target range above the minimum; aim for enough development to answer every part fully, then leave time to check accuracy.
 - Keep a clear, consistent position whenever the task asks for your opinion.
 - Answer every part of the prompt; missing one part can seriously limit Task Response.
 - Use specific, relevant examples; do not invent statistics.
