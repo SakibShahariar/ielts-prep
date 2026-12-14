@@ -14,6 +14,10 @@ This folder contains the complete Writing course. **You do not need to read ever
 
 **For everyday practice, these five files are enough.** Do not try to memorise every phrase or model answer.
 
+## Before booking in Bangladesh
+
+If you are taking IELTS in Bangladesh, check the [Bangladesh test-day guide](../exam/Bangladesh-Test-Day.md) for the current computer-delivery options, including centres that offer Writing on Paper.
+
 ## Choose what you need
 
 - **Task 1:** start with the [Task 1 master notes](IELTS-Writing-Task1-Band8-9-Notes.md); use [templates by visual type](reference/task1-templates-by-type.md) when you need extra examples.
