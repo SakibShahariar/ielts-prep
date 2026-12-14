@@ -525,7 +525,7 @@ start driving, as it enables young adults to become responsible drivers.
 | Argument | *To what extent do you agree or disagree?* | Clear position; persuade with reasons |
 | Cause and effect | *Why? What effect...?* | Causes + effects; no solutions unless asked |
 | Discussion | *Discuss both views and give your opinion* | State a clear position in the introduction; discuss both views fairly and reinforce your position in the conclusion |
-| Advantages/disadvantages | *What are the advantages and disadvantages?* | Both sides, no opinion needed |
+| Advantages/disadvantages | *What are the advantages and disadvantages?* | Explain both sides; give an opinion only if the prompt asks for one. Do not invent an outweigh verdict. |
 | Double question | *Why? Is this positive or negative?* | **Both** questions, equal weight |
 
 Same topic → different tasks. Decode the question stem before writing.
