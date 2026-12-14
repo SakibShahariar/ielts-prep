@@ -161,7 +161,7 @@ Correct the handouts' own sample errors (see below).
 - **Thesis:** one sentence at the end of the introduction; clear side + reasons. No rhetorical
   questions, no memorised outline sentences (`This essay would like to explore...`).
 - **Paraphrasing:** synonyms (mind their strength), word-form changes, clause reordering.
-- **Discussion type:** two view paragraphs, opinion in conclusion; balanced or one-sided.
+- **Discussion type:** state a clear position in the introduction, develop both views fairly in the body, and reinforce the same position in the conclusion. A candidate may acknowledge nuance; do not require an artificially one-sided argument.
 - **Advantages/disadvantages:** no opinion for `Discuss...`; explicit verdict for `outweigh`.
 - **Causes/effects:** add solutions **only** if asked; causes-and-solutions prompts omit effects.
 - **Double/multi-part question:** answer every part with enough relevant development.
