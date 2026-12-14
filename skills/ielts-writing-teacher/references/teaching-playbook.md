@@ -162,7 +162,7 @@ Correct the handouts' own sample errors (see below).
   questions, no memorised outline sentences (`This essay would like to explore...`).
 - **Paraphrasing:** synonyms (mind their strength), word-form changes, clause reordering.
 - **Discussion type:** state a clear position in the introduction, develop both views fairly in the body, and reinforce the same position in the conclusion. A candidate may acknowledge nuance; do not require an artificially one-sided argument.
-- **Advantages/disadvantages:** no opinion for `Discuss...`; explicit verdict for `outweigh`.
+- **Advantages/disadvantages:** for a plain `Discuss the advantages and disadvantages` prompt, explain both sides without inventing an outweigh verdict; give an opinion if explicitly requested. For `Do the advantages outweigh...?`, state and support a comparative verdict.
 - **Causes/effects:** add solutions **only** if asked; causes-and-solutions prompts omit effects.
 - **Double/multi-part question:** answer every part with enough relevant development.
   Coverage need not mean equal word counts; allocate space according to the demands of each part.
