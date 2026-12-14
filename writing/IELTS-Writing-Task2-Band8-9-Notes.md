@@ -357,10 +357,10 @@ For **"Discuss both views and give your opinion"**, the structure is different f
 
 | Paragraph | Rule |
 |---|---|
-| **1. Introduction** | Introduce the issue and paraphrase the two views; you may state your position here if it is clear and remains consistent. |
+| **1. Introduction** | Introduce the issue, paraphrase both views and state your position clearly. Keep it consistent throughout the essay. |
 | **2. Body 1** | View 1 — topic sentence + Point → Explanation → Example → Result |
 | **3. Body 2** | View 2 — same structure |
-| **4. Conclusion** | Summarise the key contrast and make your opinion clear if the prompt asks for it. Do not force a fixed sequence of views, paired conjunctions or an extra suggestion. |
+| **4. Conclusion** | Summarise the key contrast and reinforce the same opinion stated in the introduction. Do not introduce a new position or force a fixed sequence of views, paired conjunctions or an extra suggestion. |
 
 Useful twist words for linking the two views: `that` · `however` · `whereas`.
 
@@ -483,18 +483,18 @@ start driving, as it enables young adults to become responsible drivers.
 | Function | Phrases |
 |---|---|
 | **Agree/disagree intro** | *While X is beneficial, I argue that Y means it is not superior to...* |
-| **Discussion intro (no opinion)** | *There are strong arguments on both sides of this debate.* |
+| **Discussion introduction** | *Although both views have merit, I believe that...* (state a genuine, direct position rather than a memorised formula) |
 | **View 1** | *On the one hand, numerous people support... · Primarily,... · As a result,...* |
 | **View 2** | *On the other hand, some believe that... · Furthermore,... · Consequently,...* |
 | **Example** | *A notable example is... · which resulted in...* |
-| **Opinion in conclusion** | *I firmly believe that... · Provided that..., I believe... · Ultimately, the choice comes down to...* |
+| **Reinforcing the position in the conclusion** | *For these reasons, I remain convinced that... · Overall, the stronger case is...* |
 | **Final line** | *Ultimately, the preference depends on the individual's priorities.* |
 
 ---
 
 ## 5. Band 8–9 checklist
 
-- [ ] For discussion type, address both views and make your own position clear; it may appear in the introduction and/or conclusion
+- [ ] For discussion type, address both views fairly; state your position clearly in the introduction and maintain it throughout
 - [ ] Both views given a full body paragraph with Point → Explanation → Example → Result
 - [ ] Opinion is clear and consistent throughout; the conclusion reinforces it without introducing a new argument
 - [ ] Exact question answered (`to what extent` → degree of agreement; `discuss both` → both views)
@@ -524,7 +524,7 @@ start driving, as it enables young adults to become responsible drivers.
 |---|---|---|
 | Argument | *To what extent do you agree or disagree?* | Clear position; persuade with reasons |
 | Cause and effect | *Why? What effect...?* | Causes + effects; no solutions unless asked |
-| Discussion | *Discuss both views and give your opinion* | Both views in separate paragraphs + your opinion |
+| Discussion | *Discuss both views and give your opinion* | State a clear position in the introduction; discuss both views fairly and reinforce your position in the conclusion |
 | Advantages/disadvantages | *What are the advantages and disadvantages?* | Both sides, no opinion needed |
 | Double question | *Why? Is this positive or negative?* | **Both** questions, equal weight |
 
