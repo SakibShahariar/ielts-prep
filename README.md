@@ -16,6 +16,10 @@ Choose one skill and follow its recommended study path. Each section has one mai
 | Listening | [Listening master book](listening/IELTS-Listening-Band8-9-Master-Book.md) · [Audio-backed practice resources](listening/IELTS-Listening-Audio-Practice-Resources.md) | Question types, prediction, real recordings, answer keys and transcript review |
 | Speaking | [Speaking master book](speaking/IELTS-Speaking-Band8-9-Master-Book.md) | Parts 1–3, fluency, vocabulary and pronunciation |
 
+## Bangladesh test-day information
+
+If you are booking IELTS in Bangladesh, read the [Bangladesh test-day guide](exam/Bangladesh-Test-Day.md) before choosing a delivery option. It distinguishes the legacy paper-based test from the newer computer-delivered option with Writing on Paper and links to official booking information.
+
 ## Recommended way to study
 
 1. Choose the skill you are practising.
