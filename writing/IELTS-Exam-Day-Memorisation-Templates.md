@@ -20,7 +20,7 @@ Use the correct singular or plural noun: *the line graph illustrates*; *the two 
 
 > Overall, [the most important overall pattern or change]. In addition, [the second most important feature, such as the highest/lowest category, a contrast, a crossover, or the main start-to-finish change].
 
-Choose the most significant features. Do not list exact figures here. The overview must describe the big picture, not merely say that the visual contains information.
+Choose the most significant features. The overview must describe the big picture, not merely say that the visual contains information. Exact figures are usually more useful in the detail paragraphs, but they are not prohibited in an overview; include one only when it helps summarise or clarify a key feature.
 
 ## Paragraph 3 — Body 1
 

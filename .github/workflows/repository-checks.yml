@@ -22,3 +22,5 @@ jobs:
           python-version: "3.x"
       - name: Check local Markdown links
         run: python scripts/check_markdown_links.py
+      - name: Check IELTS content integrity
+        run: python scripts/check_ielts_content.py

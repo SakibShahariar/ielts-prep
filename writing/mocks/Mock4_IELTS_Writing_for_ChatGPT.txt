@@ -8,15 +8,12 @@ Paste everything below the line into ChatGPT. If you want a blind
 re-grade, delete the APPENDIX at the end before pasting.
 
 INSTRUCTION FOR CHATGPT:
-Act as a certified IELTS Writing examiner. Grade both essays below
-using the official IELTS public band descriptors (May 2023).
-Score Task Achievement/Task Response, Coherence and Cohesion,
-Lexical Resource, and Grammatical Range and Accuracy separately,
-with quoted evidence for every band. Apply the official caps/
-penalties (e.g. no clear overview in Academic Task 1 = max Band 5).
-Calculate: Task band = average of the 4 criteria;
-Writing band = (Task 1 band x 1 + Task 2 band x 2) / 3, rounded
-to the nearest whole/half band. State that this is an estimate.
+Act as an IELTS Writing coach providing an unofficial, evidence-based estimate. Do not claim to be a certified or official IELTS examiner, and do not imply that your assessment is an official result.
+Assess both essays against the official IELTS public band descriptors (updated May 2023). Score Task Achievement/Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy separately, with quoted evidence and the relevant descriptor features for every score.
+Do not invent automatic caps or penalties. If an Academic Task 1 overview is absent or unclear, explain its effect on Task Achievement by applying the complete descriptor; do not impose a fixed numerical ceiling.
+If the exact prompt, source visual or essential data are missing or reconstructed, distinguish verified information from inference. Mark any affected criterion as not reliably scorable, give provisional language feedback, and request the original material. Do not invent missing requirements or figures, and do not calculate a definitive task or combined Writing band when essential task evidence is incomplete.
+When the task evidence is complete, calculate: task band = average of its four criteria; estimated Writing band = (Task 1 band x 1 + Task 2 band x 2) / 3. Show the unrounded result and, if useful, a nearest-half-band estimate. State that this is unofficial; IELTS has not published a separate explicit Writing rounding rule.
+
 Do NOT invent data for the Task 1 chart — see note below.
 
 IMPORTANT NOTE ON TASK 1 DATA:
@@ -24,6 +21,9 @@ The original printed question paper/bar chart was not included in
 the photos. Only the figures the candidate quoted are given in the
 reconstructed prompt below. Do not hallucinate other values.
 Some figures are ambiguous in the handwriting and are flagged.
+
+IMPORTANT ASSESSMENT LIMITATION — INCOMPLETE SOURCE MATERIAL:
+The original Task 1 visual is not included; the prompt and data below are reconstructed from the candidate's response and may omit or misstate information shown in the original. The exact printed Task 2 question is also unavailable and has been reconstructed from the candidate's introduction and essay. Treat the reconstructed wording as provisional, not as a verified exam prompt. Do not invent missing chart/table/graph values or assume that the reconstructed prompt captures every task requirement. You may give useful feedback on grammar, vocabulary, organisation and the content visible in the response, but mark Task Achievement and Task Response as not reliably scorable from this evidence. Do not calculate definitive Task 1, Task 2 or combined Writing bands. Request the original Task 1 visual and exact Task 2 prompt before giving reliable criterion scores.
 
 ---------------------------------------------------------
 TASK 1 — ACADEMIC (reconstructed from candidate's introduction)

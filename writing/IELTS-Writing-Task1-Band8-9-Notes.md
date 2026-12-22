@@ -228,7 +228,7 @@ Keep linkers **invisible** at Band 8: a few precise ones (`by contrast`, `wherea
 - [ ] **No first/second person, no contractions, no bullets**
 - [ ] **No copied rubric wording**
 - [ ] Every key feature has data support; every comparison is relevant
-- [ ] Overview is present, clear, and contains no specific figures
+- [ ] Overview is present and clear; any figure included supports rather than replaces the summary
 - [ ] At least 150 words; enough detail to cover the key features without padding
 
 **Complex structures worth using (accurately!):**
@@ -269,7 +269,7 @@ If any box fails, that criterion is Band 7 or below — fix it before chasing mo
 
 ## 10. Practice plan to Band 8–9
 
-1. **Overview drills (10 a day):** for any chart, write 2 overview sentences only — trend + extremes/start-end. No figures.
+1. **Overview drills (10 a day):** for any chart, write two overview sentences focusing on the trend and extremes or start/end comparison; use figures only if they clarify a key feature.
 2. **Paraphrase drills:** rewrite 5 prompts' introductions using a different reporting verb each time.
 3. **Error log:** record your 3 most frequent systematic errors; do not write another essay until you can avoid them for 3 scripts in a row.
 4. **Timed essays:** 2 per week, 20 minutes exactly; self-mark with §8 before checking with a teacher.
@@ -475,7 +475,7 @@ Replace the **headword itself** with an accurate standalone synonym:
 - **Overview:** `Overall, it is evident that...` plus a second big-picture point with
   `Another interesting point is that...`
 - The overview can describe: a **fluctuating trend** in one series while others rise; which
-  series was **most popular at the end**; start vs end comparison. **No exact figures** in the overview.
+  series was **most popular at the end**; start vs end comparison. **figures only when they clarify a key feature** in the overview.
 - **Body 1:** `Looking at the details, it can be observed that...`
 - **Body 2:** `Upon closer inspection, it is apparent that...`
 - **Contrast:** `while`, `On the other hand`.
@@ -611,7 +611,7 @@ Three series: **John F. Kennedy**, **La Guardia**, **Newark** (millions of passe
 
 ## 6. Band 8–9 checklist for these two tasks
 
-- [ ] Overview gives the big picture with **no exact figures**
+- [ ] Overview gives the big picture with **figures only when they clarify a key feature**
 - [ ] All three airports / the whole period covered
 - [ ] Data supported with `approximately · about · roughly · close to · just above · a little over`
 - [ ] Trend vocabulary varied — no repeated `remarkably` or `significant`
@@ -649,7 +649,7 @@ When a task gives **two different kinds of visual**, treat them as two separate 
 - Keep each visual in **its own body paragraph** — do not mix table figures and pie percentages in one paragraph.
 - Use `while` in the introduction and `whereas` in the overview to link the two visuals.
 - State the **units for each visual** in the introduction (e.g. £m for the table, % for the pie charts).
-- The overview still contains **no exact figures**.
+- The overview still contains **figures only when they clarify a key feature**.
 - `On the other hand` is a safe body-2 opener when the two visuals show different kinds of information.
 
 ---
@@ -736,7 +736,7 @@ technology and building and transport.
 
 - [ ] Both visual types named in the introduction, with units for each
 - [ ] Overview covers one main point from **each** visual, linked with `while` / `whereas`
-- [ ] Overview contains **no exact figures**
+- [ ] Overview contains **figures only when they clarify a key feature**
 - [ ] Body 1 describes only the first visual; Body 2 only the second
 - [ ] Key features selected and supported with data (£m for table, % for pie charts)
 - [ ] Comparisons made — biggest source, biggest share, changes over time
@@ -909,7 +909,7 @@ stages — mix time linkers (`next`, `then`, `subsequently`) with stage verbs (`
 - [ ] No human actor needed; no personal opinion
 
 **Map**
-- [ ] Overview names the overall transformation and key changes, no exact figures
+- [ ] Overview names the overall transformation and key changes, figures only when they clarify a key feature
 - [ ] Past simple passive used accurately (`was constructed`, `were replaced`)
 - [ ] Locations used correctly (`in the north-east corner`, `on the south side`)
 - [ ] Changes grouped logically (airport buildings, transport, surrounding land)
@@ -979,14 +979,14 @@ Alternative with `there`: *From January to February, there was a slight increase
 - Detail openers: `Turning to the details...` · `As can be seen from the graph...` ·
   `At first glance it is clear...`
 - Avoid lists of detail; a single "conclusion" sentence may round off the report, but the
-  **clear overview** is what earns Band 7+ — keep it near the top with no exact figures.
+  **clear overview** is what earns Band 7+ — keep it near the top with figures only when they clarify a key feature.
 
 ## Exam-day algorithm (classes + lectures combined)
 
 1. **Analyse (3 min):** task type, units, period, 2–3 key features, the overview.
 2. **Intro:** paraphrase + period + units.
-3. **Overview:** overall trend/extremes/start-end — **no figures**.
+3. **Overview:** overall trend/extremes/start-end — **figures only when they clarify a key feature**.
 4. **Body 1:** first group/trend — topic sentence → data → comparison → result.
 5. **Body 2:** second group/trend — same pattern, varied vocabulary.
-6. **Check (3 min):** at least 150 words · overview present and figure-free · all series covered ·
+6. **Check (3 min):** at least 150 words · overview present and focused on key features; figures are optional when useful · all series covered ·
    plurals · articles · prepositions · no bullets · no opinion.
